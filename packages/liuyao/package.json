@@ -1,0 +1,52 @@
+{
+  "name": "@iching/liuyao",
+  "version": "0.0.0",
+  "description": "Liu Yao (六爻) casting and plate facts: coins, yarrow, numbers, time, manual and named casting; Na Jia, shi/ying, six relations, six spirits, hidden spirits, void and changed hexagram. Facts only, no interpretation.",
+  "keywords": [
+    "liuyao",
+    "iching",
+    "najia",
+    "divination",
+    "chinese-metaphysics",
+    "六爻",
+    "纳甲",
+    "易经",
+    "排盘"
+  ],
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./data": {
+      "types": "./dist/data/index.d.ts",
+      "import": "./dist/data/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/astrozi-ai/liuyao.git",
+    "directory": "packages/liuyao"
+  },
+  "homepage": "https://github.com/astrozi-ai/liuyao#readme",
+  "bugs": "https://github.com/astrozi-ai/liuyao/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@iching/core": "0.6.0"
+  }
+}

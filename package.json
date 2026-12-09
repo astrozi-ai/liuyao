@@ -1,0 +1,27 @@
+{
+  "name": "liuyao-monorepo",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "check:source": "bun scripts/check-source.ts",
+    "lint": "biome lint --diagnostic-level=error .",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p packages/liuyao/tsconfig.build.json",
+    "test": "bun --bun vitest run",
+    "check": "bun run check:source && bun run lint && bun run typecheck && bun run build && bun run test",
+    "engine:nsh": "bun scripts/build-nsh-engine.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
+    "@types/bun": "1.4.5",
+    "quickjs-emscripten-core": "0.32.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}
