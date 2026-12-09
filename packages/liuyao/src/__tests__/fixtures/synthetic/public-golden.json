@@ -1,0 +1,4577 @@
+{
+	"seed": 20261205,
+	"records": [
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 1,
+				"movingPositions": [
+					1,
+					2
+				],
+				"datetime": "1955-09-16T17:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "1乾 → 33遯",
+			"palace": "qian 世6 应3",
+			"calendar": "乙未 乙酉 庚辰 乙酉 | 农历 1955-8-1 | 白露",
+			"kongWang": "申酉",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阳动 甲子 water offspring baihu",
+				"2 阳动 甲寅 wood wealth xuanwu",
+				"3 阳 甲辰 earth parent qinglong 应",
+				"4 阳 壬午 fire officer zhuque",
+				"5 阳 壬申 metal sibling gouchen",
+				"6 阳 壬戌 earth parent tengshe 世"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth parent baihu",
+				"2 阴 丙午 fire officer xuanwu",
+				"3 阳 丙申 metal sibling qinglong 应",
+				"4 阳 壬午 fire officer zhuque",
+				"5 阳 壬申 metal sibling gouchen",
+				"6 阳 壬戌 earth parent tengshe 世"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"lushen 申 @5",
+				"yuede 庚",
+				"yima 寅 @2",
+				"xianchi 午 @4",
+				"wangwang 子 @1",
+				"tianyu 寅 @2",
+				"tianzei 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 2,
+				"movingPositions": [
+					2,
+					6
+				],
+				"datetime": "2015-12-11T03:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "2坤 → 4蒙",
+			"palace": "kun 世6 应3",
+			"calendar": "乙未 戊子 辛酉 庚寅 | 农历 2015-11-1 | 大雪",
+			"kongWang": "子丑",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阴 乙未 earth sibling baihu",
+				"2 阴动 乙巳 fire parent xuanwu",
+				"3 阴 乙卯 wood officer qinglong 应",
+				"4 阴 癸丑 earth sibling zhuque",
+				"5 阴 癸亥 water wealth gouchen",
+				"6 阴动 癸酉 metal offspring tengshe 世"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood officer baihu",
+				"2 阳 戊辰 earth sibling xuanwu",
+				"3 阴 戊午 fire parent qinglong 应",
+				"4 阴 丙戌 earth sibling zhuque",
+				"5 阴 丙子 water wealth gouchen",
+				"6 阳 丙寅 wood officer tengshe 世"
+			],
+			"shensha": [
+				"tianxi 未 @1",
+				"tianyi_medical 卯 @3",
+				"lushen 酉 @6",
+				"huagai 未 @1",
+				"yima 亥 @5",
+				"xianchi 酉 @6",
+				"tianyu 巳 @2",
+				"tianzei 卯 @3",
+				"tianku 酉 @6",
+				"zaisha 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 3,
+				"movingPositions": [],
+				"datetime": "2027-10-25T07:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "3屯",
+			"palace": "kan 世2 应5",
+			"calendar": "丁未 庚戌 丁丑 甲辰 | 农历 2027-9-26 | 霜降",
+			"kongWang": "申酉",
+			"guaShen": "未@2",
+			"lines": [
+				"1 阳 庚子 water sibling zhuque",
+				"2 阴 庚寅 wood offspring gouchen 世",
+				"3 阴 庚辰 earth officer tengshe  | 伏 戊午 fire wealth",
+				"4 阴 戊申 metal parent baihu",
+				"5 阳 戊戌 earth officer xuanwu 应",
+				"6 阴 戊子 water sibling qinglong"
+			],
+			"changedLines": null,
+			"shensha": [
+				"tianxi 辰 @3",
+				"baihu_sha 辰 @3",
+				"wangwang 辰 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 4,
+				"movingPositions": [
+					1,
+					5
+				],
+				"datetime": "1972-01-20T07:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "4蒙 → 61中孚",
+			"palace": "li 世4 应1",
+			"calendar": "辛亥 辛丑 庚戌 庚辰 | 农历 1971-12-5 | 小寒",
+			"kongWang": "寅卯",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阴动 戊寅 wood parent baihu 应",
+				"2 阳 戊辰 earth offspring xuanwu",
+				"3 阴 戊午 fire sibling qinglong",
+				"4 阴 丙戌 earth offspring zhuque 世 | 伏 己酉 metal wealth",
+				"5 阴动 丙子 water officer gouchen",
+				"6 阳 丙寅 wood parent tengshe"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire sibling baihu 应",
+				"2 阳 丁卯 wood parent xuanwu",
+				"3 阴 丁丑 earth offspring qinglong",
+				"4 阴 辛未 earth offspring zhuque 世",
+				"5 阳 辛巳 fire sibling gouchen",
+				"6 阳 辛卯 wood parent tengshe"
+			],
+			"shensha": [
+				"yuede 庚",
+				"tianmu 寅 @1,6",
+				"xianchi 午 @3",
+				"tianyu 寅 @1,6",
+				"tianzei 寅 @1,6",
+				"sangche 午 @3",
+				"tianku 戌 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 5,
+				"movingPositions": [
+					1,
+					5
+				],
+				"datetime": "1962-05-11T06:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "5需 → 46升",
+			"palace": "kun 世4 应1",
+			"calendar": "壬寅 乙巳 己酉 辛未 | 农历 1962-4-8 | 立夏",
+			"kongWang": "寅卯",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳动 甲子 water wealth tengshe 应",
+				"2 阳 甲寅 wood officer baihu  | 伏 乙巳 fire parent",
+				"3 阳 甲辰 earth sibling xuanwu",
+				"4 阴 戊申 metal offspring qinglong 世",
+				"5 阳动 戊戌 earth sibling zhuque",
+				"6 阴 戊子 water wealth gouchen"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling tengshe 应",
+				"2 阳 辛亥 water wealth baihu",
+				"3 阳 辛酉 metal offspring xuanwu",
+				"4 阴 癸丑 earth sibling qinglong 世",
+				"5 阴 癸亥 water wealth zhuque",
+				"6 阴 癸酉 metal offspring gouchen"
+			],
+			"shensha": [
+				"tianyi 子,申 @1,4,6",
+				"tianer 寅 @2",
+				"tianmu 申 @4",
+				"huagai 戌 @5",
+				"sangche 子 @1,6",
+				"zaisha 子 @1,6",
+				"tianyu 寅 @2",
+				"tianku 戌 @5",
+				"tianzei 戌 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 6,
+				"movingPositions": [
+					2,
+					4
+				],
+				"datetime": "1990-01-21T00:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "6讼 → 20观",
+			"palace": "li 世4 应1",
+			"calendar": "己巳 丁丑 丙戌 壬辰 | 农历 1989-12-25 | 大寒",
+			"kongWang": "午未",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阴 戊寅 wood parent zhuque 应",
+				"2 阳动 戊辰 earth offspring gouchen",
+				"3 阴 戊午 fire sibling tengshe  | 伏 己亥 water officer",
+				"4 阳动 壬午 fire sibling baihu 世",
+				"5 阳 壬申 metal wealth xuanwu",
+				"6 阳 壬戌 earth offspring qinglong"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth offspring zhuque 应",
+				"2 阴 乙巳 fire sibling gouchen",
+				"3 阴 乙卯 wood parent tengshe",
+				"4 阴 辛未 earth offspring baihu 世",
+				"5 阳 辛巳 fire sibling xuanwu",
+				"6 阳 辛卯 wood parent qinglong"
+			],
+			"shensha": [
+				"wenchang 申 @5",
+				"tianmu 寅 @1",
+				"xianchi 午 @3,4",
+				"tianer 申 @5",
+				"yima 申 @5",
+				"tianyu 寅 @1",
+				"tianzei 寅 @1",
+				"sangche 午 @3,4",
+				"yangren 午 @3,4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 7,
+				"movingPositions": [
+					1,
+					2,
+					3,
+					6
+				],
+				"datetime": "1997-01-25T13:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "7师 → 22贲",
+			"palace": "kan 世3 应6",
+			"calendar": "丙子 辛丑 丁卯 辛亥 | 农历 1996-12-17 | 大寒",
+			"kongWang": "戌亥",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴动 戊寅 wood offspring zhuque",
+				"2 阳动 戊辰 earth officer gouchen",
+				"3 阴动 戊午 fire wealth tengshe 世",
+				"4 阴 癸丑 earth officer baihu",
+				"5 阴 癸亥 water sibling xuanwu",
+				"6 阴动 癸酉 metal parent qinglong 应"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood offspring zhuque",
+				"2 阴 己丑 earth officer gouchen",
+				"3 阳 己亥 water sibling tengshe 世",
+				"4 阴 丙戌 earth officer baihu",
+				"5 阴 丙子 water sibling xuanwu",
+				"6 阳 丙寅 wood offspring qinglong 应"
+			],
+			"shensha": [
+				"lushen 午 @3",
+				"tianyi_medical 亥 @5",
+				"tianyi 酉,亥 @5,6",
+				"wenchang 酉 @6",
+				"tianmu 寅 @1",
+				"huagai 辰 @2",
+				"xianchi 午 @3",
+				"tianyu 寅 @1",
+				"tianzei 寅 @1",
+				"sangche 午 @3",
+				"zaisha 午 @3",
+				"wangwang 丑 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 8,
+				"movingPositions": [
+					2,
+					4,
+					6
+				],
+				"datetime": "2032-02-18T23:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "8比 → 6讼",
+			"palace": "kun 世3 应6",
+			"calendar": "壬子 壬寅 甲午 丙子 | 农历 2032-1-8 | 立春",
+			"kongWang": "辰巳",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴 乙未 earth sibling qinglong",
+				"2 阴动 乙巳 fire parent zhuque",
+				"3 阴 乙卯 wood officer gouchen 世",
+				"4 阴动 戊申 metal offspring tengshe",
+				"5 阳 戊戌 earth sibling baihu",
+				"6 阴动 戊子 water wealth xuanwu 应"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood officer qinglong",
+				"2 阳 戊辰 earth sibling zhuque",
+				"3 阴 戊午 fire parent gouchen 世",
+				"4 阳 壬午 fire parent tengshe",
+				"5 阳 壬申 metal offspring baihu",
+				"6 阳 壬戌 earth sibling xuanwu 应"
+			],
+			"shensha": [
+				"tianyi 丑,未 @1",
+				"wenchang 巳 @2",
+				"tianyi_medical 卯 @3",
+				"tianxi 戌 @5",
+				"tianer 巳 @2",
+				"xianchi 卯 @3",
+				"yima 申 @4",
+				"tianku 未 @1",
+				"yangren 卯 @3",
+				"baihu_sha 申 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 9,
+				"movingPositions": [
+					4
+				],
+				"datetime": "2035-04-21T22:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "9小畜 → 1乾",
+			"palace": "xun 世1 应4",
+			"calendar": "乙卯 庚辰 壬子 壬子 | 农历 2035-3-14 | 谷雨",
+			"kongWang": "寅卯",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 甲子 water parent xuanwu 世",
+				"2 阳 甲寅 wood sibling qinglong",
+				"3 阳 甲辰 earth wealth zhuque  | 伏 辛酉 metal officer",
+				"4 阴动 辛未 earth wealth gouchen 应",
+				"5 阳 辛巳 fire offspring tengshe",
+				"6 阳 辛卯 wood sibling baihu"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent xuanwu 世",
+				"2 阳 甲寅 wood sibling qinglong",
+				"3 阳 甲辰 earth wealth zhuque",
+				"4 阳 壬午 fire offspring gouchen 应",
+				"5 阳 壬申 metal officer tengshe",
+				"6 阳 壬戌 earth wealth baihu"
+			],
+			"shensha": [
+				"wenchang 寅 @2",
+				"tianyi 卯,巳 @5,6",
+				"yuede 壬",
+				"yima 寅 @2",
+				"huagai 未 @4",
+				"tianer 巳 @5",
+				"yangren 子 @1",
+				"tianyu 巳 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 10,
+				"movingPositions": [
+					1,
+					3
+				],
+				"datetime": "1951-11-25T23:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "10履 → 44姤",
+			"palace": "gen 世5 应2",
+			"calendar": "辛卯 己亥 己巳 丙子 | 农历 1951-10-27 | 小雪",
+			"kongWang": "戌亥",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳动 丁巳 fire parent tengshe",
+				"2 阳 丁卯 wood officer baihu 应",
+				"3 阴动 丁丑 earth sibling xuanwu",
+				"4 阳 壬午 fire parent qinglong",
+				"5 阳 壬申 metal offspring zhuque 世 | 伏 丙子 water wealth",
+				"6 阳 壬戌 earth sibling gouchen"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling tengshe",
+				"2 阳 辛亥 water wealth baihu 应",
+				"3 阳 辛酉 metal offspring xuanwu",
+				"4 阳 壬午 fire parent qinglong",
+				"5 阳 壬申 metal offspring zhuque 世",
+				"6 阳 壬戌 earth sibling gouchen"
+			],
+			"shensha": [
+				"tianyi_medical 巳 @1",
+				"lushen 午 @4",
+				"tianyi 子,申 @5",
+				"tianer 申 @5",
+				"baihu_sha 巳 @1",
+				"yangren 巳 @1",
+				"sangche 午 @4",
+				"tianku 申 @5",
+				"tianyu 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 11,
+				"movingPositions": [
+					1
+				],
+				"datetime": "2023-11-18T08:00:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "11泰 → 46升",
+			"palace": "kun 世3 应6",
+			"calendar": "癸卯 癸亥 庚辰 甲申 | 农历 2023-10-6 | 立冬",
+			"kongWang": "申酉",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳动 甲子 water wealth baihu",
+				"2 阳 甲寅 wood officer xuanwu  | 伏 乙巳 fire parent",
+				"3 阳 甲辰 earth sibling qinglong 世",
+				"4 阴 癸丑 earth sibling zhuque",
+				"5 阴 癸亥 water wealth gouchen",
+				"6 阴 癸酉 metal offspring tengshe 应"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling baihu",
+				"2 阳 辛亥 water wealth xuanwu",
+				"3 阳 辛酉 metal offspring qinglong 世",
+				"4 阴 癸丑 earth sibling zhuque",
+				"5 阴 癸亥 water wealth gouchen",
+				"6 阴 癸酉 metal offspring tengshe 应"
+			],
+			"shensha": [
+				"tianyi 丑,未 @4",
+				"wenchang 亥 @5",
+				"xianchi 子 @1",
+				"tianmu 寅 @2",
+				"yima 寅 @2",
+				"tianzei 辰 @3",
+				"yangren 酉 @6",
+				"zaisha 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 12,
+				"movingPositions": [
+					2,
+					5
+				],
+				"datetime": "2030-10-15T14:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "12否 → 64未济",
+			"palace": "qian 世3 应6",
+			"calendar": "庚戌 丙戌 癸未 癸亥 | 农历 2030-9-19 | 寒露",
+			"kongWang": "申酉",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴 乙未 earth parent xuanwu  | 伏 甲子 water offspring",
+				"2 阴动 乙巳 fire officer qinglong",
+				"3 阴 乙卯 wood wealth zhuque 世",
+				"4 阳 壬午 fire officer gouchen",
+				"5 阳动 壬申 metal sibling tengshe",
+				"6 阳 壬戌 earth parent baihu 应"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood wealth xuanwu",
+				"2 阳 戊辰 earth parent qinglong",
+				"3 阴 戊午 fire officer zhuque 世",
+				"4 阳 己酉 metal sibling gouchen",
+				"5 阴 己未 earth parent tengshe",
+				"6 阳 己巳 fire officer baihu 应"
+			],
+			"shensha": [
+				"tianyi_medical 未 @1",
+				"tianyi 卯,巳 @2,3",
+				"wenchang 卯 @3",
+				"yuede 丙",
+				"tianmu 巳 @2",
+				"yima 巳 @2",
+				"xianchi 卯 @3",
+				"huagai 戌 @6",
+				"tianku 未 @1",
+				"tianzei 巳 @2",
+				"sangche 卯 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 13,
+				"movingPositions": [
+					4
+				],
+				"datetime": "2004-01-18T16:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "13同人 → 37家人",
+			"palace": "li 世3 应6",
+			"calendar": "癸未 乙丑 丁酉 庚子 | 农历 2003-12-28 | 小寒",
+			"kongWang": "辰巳",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳 己卯 wood parent zhuque",
+				"2 阴 己丑 earth offspring gouchen",
+				"3 阳 己亥 water officer tengshe 世",
+				"4 阳动 壬午 fire sibling baihu",
+				"5 阳 壬申 metal wealth xuanwu",
+				"6 阳 壬戌 earth offspring qinglong 应"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood parent zhuque",
+				"2 阴 己丑 earth offspring gouchen",
+				"3 阳 己亥 water officer tengshe 世",
+				"4 阴 辛未 earth offspring baihu",
+				"5 阳 辛巳 fire sibling xuanwu",
+				"6 阳 辛卯 wood parent qinglong 应"
+			],
+			"shensha": [
+				"tianyi_medical 亥 @3",
+				"tianyi 酉,亥 @3",
+				"lushen 午 @4",
+				"yima 亥 @3",
+				"xianchi 午 @4",
+				"tianer 申 @5",
+				"wangwang 丑 @2",
+				"sangche 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 14,
+				"movingPositions": [
+					4,
+					5
+				],
+				"datetime": "1992-06-11T18:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "14大有 → 9小畜",
+			"palace": "qian 世3 应6",
+			"calendar": "壬申 丙午 戊午 己未 | 农历 1992-5-11 | 芒种",
+			"kongWang": "子丑",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳 甲子 water offspring gouchen",
+				"2 阳 甲寅 wood wealth tengshe",
+				"3 阳 甲辰 earth parent baihu 世",
+				"4 阳动 己酉 metal sibling xuanwu",
+				"5 阴动 己未 earth parent qinglong",
+				"6 阳 己巳 fire officer zhuque 应"
+			],
+			"changedLines": [
+				"1 阳 甲子 water offspring gouchen",
+				"2 阳 甲寅 wood wealth tengshe",
+				"3 阳 甲辰 earth parent baihu 世",
+				"4 阴 辛未 earth parent xuanwu",
+				"5 阳 辛巳 fire officer qinglong",
+				"6 阳 辛卯 wood wealth zhuque 应"
+			],
+			"shensha": [
+				"tianyi 丑,未 @5",
+				"lushen 巳 @6",
+				"tianyi_medical 巳 @6",
+				"yuede 丙",
+				"tianer 寅 @2",
+				"huagai 辰 @3",
+				"baihu_sha 子 @1",
+				"sangche 子 @1",
+				"tianzei 酉 @4",
+				"tianku 未 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 15,
+				"movingPositions": [
+					5,
+					6
+				],
+				"datetime": "2002-02-23T11:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "15谦 → 53渐",
+			"palace": "dui 世5 应2",
+			"calendar": "壬午 壬寅 壬戌 癸卯 | 农历 2002-1-12 | 雨水",
+			"kongWang": "子丑",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阴 丙辰 earth parent xuanwu",
+				"2 阴 丙午 fire officer qinglong 应 | 伏 丁卯 wood wealth",
+				"3 阳 丙申 metal sibling zhuque",
+				"4 阴 癸丑 earth parent gouchen",
+				"5 阴动 癸亥 water offspring tengshe 世",
+				"6 阴动 癸酉 metal sibling baihu"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth parent xuanwu",
+				"2 阴 丙午 fire officer qinglong 应",
+				"3 阳 丙申 metal sibling zhuque",
+				"4 阴 辛未 earth parent gouchen",
+				"5 阳 辛巳 fire officer tengshe 世",
+				"6 阳 辛卯 wood wealth baihu"
+			],
+			"shensha": [
+				"lushen 亥 @5",
+				"yima 申 @3",
+				"tianmu 亥 @5",
+				"baihu_sha 申 @3",
+				"tianzei 丑 @4",
+				"tianyu 亥 @5",
+				"sangche 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 16,
+				"movingPositions": [
+					3,
+					4,
+					6
+				],
+				"datetime": "1937-02-22T02:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "16豫 → 52艮",
+			"palace": "zhen 世1 应4",
+			"calendar": "丁丑 壬寅 己卯 乙亥 | 农历 1937-1-11 | 雨水",
+			"kongWang": "申酉",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴 乙未 earth wealth tengshe 世 | 伏 庚子 water parent",
+				"2 阴 乙巳 fire offspring baihu",
+				"3 阴动 乙卯 wood sibling xuanwu",
+				"4 阳动 庚午 fire offspring qinglong 应",
+				"5 阴 庚申 metal officer zhuque",
+				"6 阴动 庚戌 earth wealth gouchen"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth wealth tengshe 世",
+				"2 阴 丙午 fire offspring baihu",
+				"3 阳 丙申 metal officer xuanwu",
+				"4 阴 丙戌 earth wealth qinglong 应",
+				"5 阴 丙子 water parent zhuque",
+				"6 阳 丙寅 wood sibling gouchen"
+			],
+			"shensha": [
+				"tianyi_medical 卯 @3",
+				"lushen 午 @4",
+				"tianyi 子,申 @5",
+				"tianxi 戌 @6",
+				"tianer 巳 @2",
+				"yima 巳 @2",
+				"xianchi 卯 @3",
+				"tianku 未 @1",
+				"yangren 巳 @2",
+				"zaisha 卯 @3",
+				"baihu_sha 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 17,
+				"movingPositions": [
+					2,
+					4,
+					6
+				],
+				"datetime": "1942-02-23T10:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "17随 → 61中孚",
+			"palace": "zhen 世3 应6",
+			"calendar": "壬午 壬寅 丁未 己酉 | 农历 1942-1-9 | 雨水",
+			"kongWang": "寅卯",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳 庚子 water parent zhuque",
+				"2 阴动 庚寅 wood sibling gouchen",
+				"3 阴 庚辰 earth wealth tengshe 世",
+				"4 阳动 丁亥 water parent baihu  | 伏 庚午 fire offspring",
+				"5 阳 丁酉 metal officer xuanwu",
+				"6 阴动 丁未 earth wealth qinglong 应"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire offspring zhuque",
+				"2 阳 丁卯 wood sibling gouchen",
+				"3 阴 丁丑 earth wealth tengshe 世",
+				"4 阴 辛未 earth wealth baihu",
+				"5 阳 辛巳 fire offspring xuanwu",
+				"6 阳 辛卯 wood sibling qinglong 应"
+			],
+			"shensha": [
+				"tianyi 酉,亥 @4,5",
+				"wenchang 酉 @5",
+				"tianmu 亥 @4",
+				"zaisha 子 @1",
+				"wangwang 寅 @2",
+				"tianyu 亥 @4",
+				"sangche 酉 @5",
+				"tianku 未 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 18,
+				"movingPositions": [
+					2,
+					4,
+					5
+				],
+				"datetime": "2048-03-27T21:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "18蛊 → 33遯",
+			"palace": "xun 世3 应6",
+			"calendar": "戊辰 乙卯 丙申 己亥 | 农历 2048-2-14 | 春分",
+			"kongWang": "辰巳",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阴 辛丑 earth wealth zhuque",
+				"2 阳动 辛亥 water parent gouchen",
+				"3 阳 辛酉 metal officer tengshe 世",
+				"4 阴动 丙戌 earth wealth baihu",
+				"5 阴动 丙子 water parent xuanwu  | 伏 辛巳 fire offspring",
+				"6 阳 丙寅 wood sibling qinglong 应"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth wealth zhuque",
+				"2 阴 丙午 fire offspring gouchen",
+				"3 阳 丙申 metal officer tengshe 世",
+				"4 阳 壬午 fire offspring baihu",
+				"5 阳 壬申 metal officer xuanwu",
+				"6 阳 壬戌 earth wealth qinglong 应"
+			],
+			"shensha": [
+				"tianyi_medical 亥 @2",
+				"tianyi 酉,亥 @2,3",
+				"tianxi 戌 @4",
+				"tianmu 亥 @2",
+				"xianchi 子 @5",
+				"yima 寅 @6",
+				"baihu_sha 酉 @3",
+				"sangche 酉 @3",
+				"tianzei 子 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 19,
+				"movingPositions": [
+					2,
+					6
+				],
+				"datetime": "1985-01-07T19:00:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "19临 → 27颐",
+			"palace": "kun 世2 应5",
+			"calendar": "甲子 丁丑 丁未 壬寅 | 农历 1984-11-18 | 小寒",
+			"kongWang": "寅卯",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阳 丁巳 fire parent zhuque",
+				"2 阳动 丁卯 wood officer gouchen 世",
+				"3 阴 丁丑 earth sibling tengshe",
+				"4 阴 癸丑 earth sibling baihu",
+				"5 阴 癸亥 water wealth xuanwu 应",
+				"6 阴动 癸酉 metal offspring qinglong"
+			],
+			"changedLines": [
+				"1 阳 庚子 water wealth zhuque",
+				"2 阴 庚寅 wood officer gouchen 世",
+				"3 阴 庚辰 earth sibling tengshe",
+				"4 阴 丙戌 earth sibling baihu",
+				"5 阴 丙子 water wealth xuanwu 应",
+				"6 阳 丙寅 wood officer qinglong"
+			],
+			"shensha": [
+				"tianyi_medical 亥 @5",
+				"tianyi 酉,亥 @5,6",
+				"wenchang 酉 @6",
+				"yima 巳 @1",
+				"yangren 巳 @1",
+				"wangwang 丑 @3,4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 20,
+				"movingPositions": [
+					3,
+					4,
+					5
+				],
+				"datetime": "2031-03-24T14:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "20观 → 56旅",
+			"palace": "qian 世4 应1",
+			"calendar": "辛亥 辛卯 癸亥 癸亥 | 农历 2031-3-2 | 春分",
+			"kongWang": "子丑",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阴 乙未 earth parent xuanwu 应 | 伏 甲子 water offspring",
+				"2 阴 乙巳 fire officer qinglong",
+				"3 阴动 乙卯 wood wealth zhuque",
+				"4 阴动 辛未 earth parent gouchen 世",
+				"5 阳动 辛巳 fire officer tengshe  | 伏 壬申 metal sibling",
+				"6 阳 辛卯 wood wealth baihu"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth parent xuanwu 应",
+				"2 阴 丙午 fire officer qinglong",
+				"3 阳 丙申 metal sibling zhuque",
+				"4 阳 己酉 metal sibling gouchen 世",
+				"5 阴 己未 earth parent tengshe",
+				"6 阳 己巳 fire officer baihu"
+			],
+			"shensha": [
+				"tianyi 卯,巳 @2,3,5,6",
+				"wenchang 卯 @3,6",
+				"huagai 未 @1,4",
+				"tianer 巳 @2,5",
+				"yima 巳 @2,5",
+				"wangwang 巳 @2,5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 21,
+				"movingPositions": [
+					1
+				],
+				"datetime": "1991-07-18T13:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "21噬嗑 → 35晋",
+			"palace": "xun 世5 应2",
+			"calendar": "辛未 乙未 己丑 辛未 | 农历 1991-6-7 | 小暑",
+			"kongWang": "午未",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阳动 庚子 water parent tengshe",
+				"2 阴 庚寅 wood sibling baihu 应",
+				"3 阴 庚辰 earth wealth xuanwu",
+				"4 阳 己酉 metal officer qinglong",
+				"5 阴 己未 earth wealth zhuque 世",
+				"6 阳 己巳 fire offspring gouchen"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth wealth tengshe",
+				"2 阴 乙巳 fire offspring baihu 应",
+				"3 阴 乙卯 wood sibling xuanwu",
+				"4 阳 己酉 metal officer qinglong",
+				"5 阴 己未 earth wealth zhuque 世",
+				"6 阳 己巳 fire offspring gouchen"
+			],
+			"shensha": [
+				"tianyi 子,申 @1",
+				"wenchang 酉 @4",
+				"xianchi 子 @1",
+				"tianer 寅 @2",
+				"huagai 未 @5",
+				"sangche 子 @1",
+				"zaisha 酉 @4",
+				"yangren 巳 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 22,
+				"movingPositions": [
+					2
+				],
+				"datetime": "1994-03-07T04:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "22贲 → 26大畜",
+			"palace": "gen 世1 应4",
+			"calendar": "甲戌 丁卯 壬辰 丙午 | 农历 1994-1-26 | 惊蛰",
+			"kongWang": "午未",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 己卯 wood officer xuanwu 世",
+				"2 阴动 己丑 earth sibling qinglong  | 伏 丙午 fire parent",
+				"3 阳 己亥 water wealth zhuque  | 伏 丙申 metal offspring",
+				"4 阴 丙戌 earth sibling gouchen 应",
+				"5 阴 丙子 water wealth tengshe",
+				"6 阳 丙寅 wood officer baihu"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth xuanwu 世",
+				"2 阳 甲寅 wood officer qinglong",
+				"3 阳 甲辰 earth sibling zhuque",
+				"4 阴 丙戌 earth sibling gouchen 应",
+				"5 阴 丙子 water wealth tengshe",
+				"6 阳 丙寅 wood officer baihu"
+			],
+			"shensha": [
+				"tianyi 卯,巳 @1",
+				"lushen 亥 @3",
+				"tianyi_medical 亥 @3",
+				"tianxi 戌 @4",
+				"wenchang 寅 @6",
+				"yuede 甲",
+				"tianmu 亥 @3",
+				"huagai 戌 @4",
+				"xianchi 子 @5",
+				"yima 寅 @6",
+				"tianzei 子 @5",
+				"yangren 子 @5",
+				"zaisha 子 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 23,
+				"movingPositions": [],
+				"datetime": "2024-10-08T14:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "23剥",
+			"palace": "qian 世5 应2",
+			"calendar": "甲辰 甲戌 乙巳 丁亥 | 农历 2024-9-6 | 寒露",
+			"kongWang": "寅卯",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阴 乙未 earth parent qinglong",
+				"2 阴 乙巳 fire officer zhuque 应",
+				"3 阴 乙卯 wood wealth gouchen",
+				"4 阴 丙戌 earth parent tengshe",
+				"5 阴 丙子 water offspring baihu 世 | 伏 壬申 metal sibling",
+				"6 阳 丙寅 wood wealth xuanwu"
+			],
+			"changedLines": null,
+			"shensha": [
+				"tianyi_medical 未 @1",
+				"lushen 卯 @3",
+				"tianyi 子,申 @5",
+				"tianmu 巳 @2",
+				"xianchi 卯 @3",
+				"tianku 未 @1",
+				"tianzei 巳 @2",
+				"sangche 卯 @3",
+				"yangren 寅 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 24,
+				"movingPositions": [
+					6
+				],
+				"datetime": "1953-11-02T02:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "24复 → 27颐",
+			"palace": "kun 世1 应4",
+			"calendar": "癸巳 壬戌 丙辰 己亥 | 农历 1953-9-25 | 霜降",
+			"kongWang": "子丑",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 庚子 water wealth zhuque 世",
+				"2 阴 庚寅 wood officer gouchen  | 伏 乙巳 fire parent",
+				"3 阴 庚辰 earth sibling tengshe",
+				"4 阴 癸丑 earth sibling baihu 应",
+				"5 阴 癸亥 water wealth xuanwu",
+				"6 阴动 癸酉 metal offspring qinglong"
+			],
+			"changedLines": [
+				"1 阳 庚子 water wealth zhuque 世",
+				"2 阴 庚寅 wood officer gouchen",
+				"3 阴 庚辰 earth sibling tengshe",
+				"4 阴 丙戌 earth sibling baihu 应",
+				"5 阴 丙子 water wealth xuanwu",
+				"6 阳 丙寅 wood officer qinglong"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"tianyi 酉,亥 @5,6",
+				"yuede 丙",
+				"yima 寅 @2",
+				"huagai 丑 @4",
+				"tianer 亥 @5",
+				"baihu_sha 辰 @3",
+				"wangwang 辰 @3",
+				"tianyu 亥 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 25,
+				"movingPositions": [
+					1,
+					3
+				],
+				"datetime": "1993-06-10T08:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "25无妄 → 33遯",
+			"palace": "xun 世4 应1",
+			"calendar": "癸酉 戊午 壬戌 乙巳 | 农历 1993-4-21 | 芒种",
+			"kongWang": "子丑",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳动 庚子 water parent xuanwu 应",
+				"2 阴 庚寅 wood sibling qinglong",
+				"3 阴动 庚辰 earth wealth zhuque",
+				"4 阳 壬午 fire offspring gouchen 世",
+				"5 阳 壬申 metal officer tengshe",
+				"6 阳 壬戌 earth wealth baihu"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth wealth xuanwu 应",
+				"2 阴 丙午 fire offspring qinglong",
+				"3 阳 丙申 metal officer zhuque",
+				"4 阳 壬午 fire offspring gouchen 世",
+				"5 阳 壬申 metal officer tengshe",
+				"6 阳 壬戌 earth wealth baihu"
+			],
+			"shensha": [
+				"wenchang 寅 @2",
+				"tianer 寅 @2",
+				"tianmu 申 @5",
+				"yima 申 @5",
+				"baihu_sha 子 @1",
+				"sangche 子 @1",
+				"yangren 子 @1"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 26,
+				"movingPositions": [
+					3
+				],
+				"datetime": "1999-09-12T17:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "26大畜 → 41损",
+			"palace": "gen 世2 应5",
+			"calendar": "己卯 癸酉 丁卯 丁未 | 农历 1999-8-3 | 白露",
+			"kongWang": "戌亥",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阳 甲子 water wealth zhuque",
+				"2 阳 甲寅 wood officer gouchen 世 | 伏 丙午 fire parent",
+				"3 阳动 甲辰 earth sibling tengshe  | 伏 丙申 metal offspring",
+				"4 阴 丙戌 earth sibling baihu",
+				"5 阴 丙子 water wealth xuanwu 应",
+				"6 阳 丙寅 wood officer qinglong"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire parent zhuque",
+				"2 阳 丁卯 wood officer gouchen 世",
+				"3 阴 丁丑 earth sibling tengshe",
+				"4 阴 丙戌 earth sibling baihu",
+				"5 阴 丙子 water wealth xuanwu 应",
+				"6 阳 丙寅 wood officer qinglong"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"wangwang 子 @1,5",
+				"tianyu 寅 @2,6",
+				"tianku 戌 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 27,
+				"movingPositions": [
+					3,
+					5,
+					6
+				],
+				"datetime": "2027-11-06T06:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "27颐 → 63既济",
+			"palace": "xun 世4 应1",
+			"calendar": "丁未 庚戌 己丑 丁卯 | 农历 2027-10-9 | 霜降",
+			"kongWang": "午未",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳 庚子 water parent tengshe 应",
+				"2 阴 庚寅 wood sibling baihu",
+				"3 阴动 庚辰 earth wealth xuanwu  | 伏 辛酉 metal officer",
+				"4 阴 丙戌 earth wealth qinglong 世",
+				"5 阴动 丙子 water parent zhuque  | 伏 辛巳 fire offspring",
+				"6 阳动 丙寅 wood sibling gouchen"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood sibling tengshe 应",
+				"2 阴 己丑 earth wealth baihu",
+				"3 阳 己亥 water parent xuanwu",
+				"4 阴 戊申 metal officer qinglong 世",
+				"5 阳 戊戌 earth wealth zhuque",
+				"6 阴 戊子 water parent gouchen"
+			],
+			"shensha": [
+				"tianyi 子,申 @1,5",
+				"tianxi 辰 @3",
+				"baihu_sha 辰 @3",
+				"wangwang 辰 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 28,
+				"movingPositions": [
+					1,
+					2,
+					5
+				],
+				"datetime": "1936-02-22T05:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "28大过 → 55丰",
+			"palace": "zhen 世4 应1",
+			"calendar": "丙子 庚寅 甲戌 辛未 | 农历 1936-1-30 | 雨水",
+			"kongWang": "申酉",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阴动 辛丑 earth wealth qinglong 应",
+				"2 阳动 辛亥 water parent zhuque  | 伏 庚寅 wood sibling",
+				"3 阳 辛酉 metal officer gouchen",
+				"4 阳 丁亥 water parent tengshe 世 | 伏 庚午 fire offspring",
+				"5 阳动 丁酉 metal officer baihu",
+				"6 阴 丁未 earth wealth xuanwu"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood sibling qinglong 应",
+				"2 阴 己丑 earth wealth zhuque",
+				"3 阳 己亥 water parent gouchen",
+				"4 阳 庚午 fire offspring tengshe 世",
+				"5 阴 庚申 metal officer baihu",
+				"6 阴 庚戌 earth wealth xuanwu"
+			],
+			"shensha": [
+				"tianyi 丑,未 @1,6",
+				"yuede 丙",
+				"tianmu 亥 @2,4",
+				"tianzei 丑 @1",
+				"tianyu 亥 @2,4",
+				"sangche 酉 @3,5",
+				"tianku 未 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 29,
+				"movingPositions": [],
+				"datetime": "1975-05-23T04:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "29坎",
+			"palace": "kan 世6 应3",
+			"calendar": "乙卯 辛巳 己巳 辛未 | 农历 1975-4-13 | 小满",
+			"kongWang": "戌亥",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阴 戊寅 wood offspring tengshe",
+				"2 阳 戊辰 earth officer baihu",
+				"3 阴 戊午 fire wealth xuanwu 应",
+				"4 阴 戊申 metal parent qinglong",
+				"5 阳 戊戌 earth officer zhuque",
+				"6 阴 戊子 water sibling gouchen 世"
+			],
+			"changedLines": null,
+			"shensha": [
+				"lushen 午 @3",
+				"tianyi 子,申 @4,6",
+				"tianer 寅 @1",
+				"xianchi 午 @3",
+				"tianmu 申 @4",
+				"tianyu 寅 @1",
+				"tianku 戌 @5",
+				"tianzei 戌 @5",
+				"sangche 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 30,
+				"movingPositions": [
+					1,
+					4
+				],
+				"datetime": "1949-11-05T17:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "30离 → 52艮",
+			"palace": "li 世6 应3",
+			"calendar": "己丑 甲戌 庚子 丁丑 | 农历 1949-9-16 | 霜降",
+			"kongWang": "辰巳",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阳动 己卯 wood parent baihu",
+				"2 阴 己丑 earth offspring xuanwu",
+				"3 阳 己亥 water officer qinglong 应",
+				"4 阳动 己酉 metal wealth zhuque",
+				"5 阴 己未 earth offspring gouchen",
+				"6 阳 己巳 fire sibling tengshe 世"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth offspring baihu",
+				"2 阴 丙午 fire sibling xuanwu",
+				"3 阳 丙申 metal wealth qinglong 应",
+				"4 阴 丙戌 earth offspring zhuque",
+				"5 阴 丙子 water officer gouchen",
+				"6 阳 丙寅 wood parent tengshe 世"
+			],
+			"shensha": [
+				"tianyi 丑,未 @2,5",
+				"wenchang 亥 @3",
+				"tianyi_medical 未 @5",
+				"xianchi 卯 @1",
+				"huagai 丑 @2",
+				"tianer 亥 @3",
+				"tianmu 巳 @6",
+				"sangche 卯 @1",
+				"zaisha 卯 @1",
+				"tianyu 亥 @3",
+				"yangren 酉 @4",
+				"tianku 未 @5",
+				"tianzei 巳 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 31,
+				"movingPositions": [
+					2,
+					4,
+					6
+				],
+				"datetime": "1970-11-22T18:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "31咸 → 57巽",
+			"palace": "dui 世3 应6",
+			"calendar": "庚戌 丁亥 丙午 戊戌 | 农历 1970-10-24 | 小雪",
+			"kongWang": "寅卯",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阴 丙辰 earth parent zhuque",
+				"2 阴动 丙午 fire officer gouchen  | 伏 丁卯 wood wealth",
+				"3 阳 丙申 metal sibling tengshe 世",
+				"4 阳动 丁亥 water offspring baihu",
+				"5 阳 丁酉 metal sibling xuanwu",
+				"6 阴动 丁未 earth parent qinglong 应"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth parent zhuque",
+				"2 阳 辛亥 water offspring gouchen",
+				"3 阳 辛酉 metal sibling tengshe 世",
+				"4 阴 辛未 earth parent baihu",
+				"5 阳 辛巳 fire officer xuanwu",
+				"6 阳 辛卯 wood wealth qinglong 应"
+			],
+			"shensha": [
+				"wenchang 申 @3",
+				"tianyi 酉,亥 @4,5",
+				"tianxi 未 @6",
+				"tiande 月干",
+				"tianer 申 @3",
+				"yima 申 @3",
+				"tianzei 辰 @1",
+				"sangche 午 @2",
+				"yangren 午 @2",
+				"tianku 申 @3",
+				"tianyu 申 @3",
+				"wangwang 未 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 32,
+				"movingPositions": [
+					2,
+					3
+				],
+				"datetime": "1950-05-17T10:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "32恒 → 16豫",
+			"palace": "zhen 世3 应6",
+			"calendar": "庚寅 辛巳 壬子 乙巳 | 农历 1950-4-1 | 立夏",
+			"kongWang": "寅卯",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阴 辛丑 earth wealth xuanwu",
+				"2 阳动 辛亥 water parent qinglong  | 伏 庚寅 wood sibling",
+				"3 阳动 辛酉 metal officer zhuque 世",
+				"4 阳 庚午 fire offspring gouchen",
+				"5 阴 庚申 metal officer tengshe",
+				"6 阴 庚戌 earth wealth baihu 应"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth wealth xuanwu",
+				"2 阴 乙巳 fire offspring qinglong",
+				"3 阴 乙卯 wood sibling zhuque 世",
+				"4 阳 庚午 fire offspring gouchen",
+				"5 阴 庚申 metal officer tengshe",
+				"6 阴 庚戌 earth wealth baihu 应"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"lushen 亥 @2",
+				"yuede 庚",
+				"xianchi 午 @4",
+				"tianmu 申 @5",
+				"huagai 戌 @6",
+				"baihu_sha 亥 @2",
+				"wangwang 亥 @2",
+				"tianku 戌 @6",
+				"tianzei 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 33,
+				"movingPositions": [
+					1,
+					5
+				],
+				"datetime": "2033-01-09T15:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "33遯 → 30离",
+			"palace": "qian 世2 应5",
+			"calendar": "壬子 癸丑 庚申 戊子 | 农历 2032-12-9 | 小寒",
+			"kongWang": "子丑",
+			"guaShen": "未@2",
+			"lines": [
+				"1 阴动 丙辰 earth parent baihu  | 伏 甲子 water offspring",
+				"2 阴 丙午 fire officer xuanwu 世 | 伏 甲寅 wood wealth",
+				"3 阳 丙申 metal sibling qinglong",
+				"4 阳 壬午 fire officer zhuque",
+				"5 阳动 壬申 metal sibling gouchen 应",
+				"6 阳 壬戌 earth parent tengshe"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood wealth baihu",
+				"2 阴 己丑 earth parent xuanwu 世",
+				"3 阳 己亥 water offspring qinglong",
+				"4 阳 己酉 metal sibling zhuque",
+				"5 阴 己未 earth parent gouchen 应",
+				"6 阳 己巳 fire officer tengshe"
+			],
+			"shensha": [
+				"lushen 申 @3,5",
+				"yuede 庚",
+				"huagai 辰 @1",
+				"xianchi 午 @2,4",
+				"tianer 申 @3,5",
+				"sangche 午 @2,4",
+				"zaisha 午 @2,4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 34,
+				"movingPositions": [
+					2,
+					3
+				],
+				"datetime": "2009-08-11T02:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "34大壮 → 51震",
+			"palace": "kun 世4 应1",
+			"calendar": "己丑 壬申 戊子 癸丑 | 农历 2009-6-21 | 立秋",
+			"kongWang": "午未",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳 甲子 water wealth gouchen 应",
+				"2 阳动 甲寅 wood officer tengshe",
+				"3 阳动 甲辰 earth sibling baihu",
+				"4 阳 庚午 fire parent xuanwu 世",
+				"5 阴 庚申 metal offspring qinglong",
+				"6 阴 庚戌 earth sibling zhuque"
+			],
+			"changedLines": [
+				"1 阳 庚子 water wealth gouchen 应",
+				"2 阴 庚寅 wood officer tengshe",
+				"3 阴 庚辰 earth sibling baihu",
+				"4 阳 庚午 fire parent xuanwu 世",
+				"5 阴 庚申 metal offspring qinglong",
+				"6 阴 庚戌 earth sibling zhuque"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"wenchang 申 @5",
+				"yuede 壬",
+				"yima 寅 @2",
+				"baihu_sha 寅 @2",
+				"yangren 午 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 35,
+				"movingPositions": [
+					5
+				],
+				"datetime": "1995-04-11T00:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "35晋 → 12否",
+			"palace": "qian 世4 应1",
+			"calendar": "乙亥 庚辰 辛未 戊戌 | 农历 1995-3-11 | 清明",
+			"kongWang": "戌亥",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阴 乙未 earth parent baihu 应 | 伏 甲子 water offspring",
+				"2 阴 乙巳 fire officer xuanwu",
+				"3 阴 乙卯 wood wealth qinglong",
+				"4 阳 己酉 metal sibling zhuque 世",
+				"5 阴动 己未 earth parent gouchen",
+				"6 阳 己巳 fire officer tengshe"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth parent baihu 应",
+				"2 阴 乙巳 fire officer xuanwu",
+				"3 阴 乙卯 wood wealth qinglong",
+				"4 阳 壬午 fire officer zhuque 世",
+				"5 阳 壬申 metal sibling gouchen",
+				"6 阳 壬戌 earth parent tengshe"
+			],
+			"shensha": [
+				"lushen 酉 @4",
+				"huagai 未 @1,5",
+				"tianer 巳 @2,6",
+				"yima 巳 @2,6",
+				"xianchi 酉 @4",
+				"tianyu 巳 @2,6",
+				"sangche 酉 @4",
+				"tianku 酉 @4",
+				"zaisha 酉 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 36,
+				"movingPositions": [],
+				"datetime": "1994-06-08T17:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "36明夷",
+			"palace": "kan 世4 应1",
+			"calendar": "甲戌 庚午 乙丑 癸未 | 农历 1994-4-29 | 芒种",
+			"kongWang": "戌亥",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳 己卯 wood offspring qinglong 应",
+				"2 阴 己丑 earth officer zhuque",
+				"3 阳 己亥 water sibling gouchen  | 伏 戊午 fire wealth",
+				"4 阴 癸丑 earth officer tengshe 世",
+				"5 阴 癸亥 water sibling baihu",
+				"6 阴 癸酉 metal parent xuanwu"
+			],
+			"changedLines": null,
+			"shensha": [
+				"lushen 卯 @1",
+				"tianxi 丑 @2,4",
+				"xianchi 卯 @1",
+				"yima 亥 @3,5",
+				"wangwang 卯 @1",
+				"tianyu 亥 @3,5",
+				"tianzei 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 37,
+				"movingPositions": [
+					4
+				],
+				"datetime": "1941-07-07T09:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "37家人 → 13同人",
+			"palace": "xun 世2 应5",
+			"calendar": "辛巳 甲午 丙辰 丁酉 | 农历 1941-6-13 | 夏至",
+			"kongWang": "子丑",
+			"guaShen": "未@2",
+			"lines": [
+				"1 阳 己卯 wood sibling zhuque",
+				"2 阴 己丑 earth wealth gouchen 世",
+				"3 阳 己亥 water parent tengshe  | 伏 辛酉 metal officer",
+				"4 阴动 辛未 earth wealth baihu",
+				"5 阳 辛巳 fire offspring xuanwu 应",
+				"6 阳 辛卯 wood sibling qinglong"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood sibling zhuque",
+				"2 阴 己丑 earth wealth gouchen 世",
+				"3 阳 己亥 water parent tengshe",
+				"4 阳 壬午 fire offspring baihu",
+				"5 阳 壬申 metal officer xuanwu 应",
+				"6 阳 壬戌 earth wealth qinglong"
+			],
+			"shensha": [
+				"tianxi 丑 @2",
+				"tianyi 酉,亥 @3",
+				"lushen 巳 @5",
+				"tianyi_medical 巳 @5",
+				"yuede 丙",
+				"xianchi 卯 @1,6",
+				"huagai 丑 @2",
+				"wangwang 卯 @1,6",
+				"zaisha 卯 @1,6",
+				"tianyu 亥 @3",
+				"tianku 未 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 38,
+				"movingPositions": [
+					3
+				],
+				"datetime": "1998-09-22T02:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "38睽 → 14大有",
+			"palace": "gen 世4 应1",
+			"calendar": "戊寅 辛酉 壬申 乙巳 | 农历 1998-8-2 | 白露",
+			"kongWang": "戌亥",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳 丁巳 fire parent xuanwu 应",
+				"2 阳 丁卯 wood officer qinglong",
+				"3 阴动 丁丑 earth sibling zhuque",
+				"4 阳 己酉 metal offspring gouchen 世",
+				"5 阴 己未 earth sibling tengshe  | 伏 丙子 water wealth",
+				"6 阳 己巳 fire parent baihu"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth xuanwu 应",
+				"2 阳 甲寅 wood officer qinglong",
+				"3 阳 甲辰 earth sibling zhuque",
+				"4 阳 己酉 metal offspring gouchen 世",
+				"5 阴 己未 earth sibling tengshe",
+				"6 阳 己巳 fire parent baihu"
+			],
+			"shensha": [
+				"tianyi 卯,巳 @1,2,6",
+				"tianyi_medical 丑 @3",
+				"tianmu 巳 @1,6",
+				"baihu_sha 卯 @2",
+				"sangche 卯 @2"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 39,
+				"movingPositions": [
+					5
+				],
+				"datetime": "2023-04-03T16:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "39蹇 → 15谦",
+			"palace": "dui 世4 应1",
+			"calendar": "癸卯 乙卯 辛卯 甲午 | 农历 2023-闰2-13 | 春分",
+			"kongWang": "午未",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阴 丙辰 earth parent baihu 应",
+				"2 阴 丙午 fire officer xuanwu  | 伏 丁卯 wood wealth",
+				"3 阳 丙申 metal sibling qinglong",
+				"4 阴 戊申 metal sibling zhuque 世",
+				"5 阳动 戊戌 earth parent gouchen",
+				"6 阴 戊子 water offspring tengshe"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth parent baihu 应",
+				"2 阴 丙午 fire officer xuanwu",
+				"3 阳 丙申 metal sibling qinglong",
+				"4 阴 癸丑 earth parent zhuque 世",
+				"5 阴 癸亥 water offspring gouchen",
+				"6 阴 癸酉 metal sibling tengshe"
+			],
+			"shensha": [
+				"tianyi 寅,午 @2",
+				"tianxi 戌 @5",
+				"wenchang 子 @6",
+				"xianchi 子 @6",
+				"tianku 申 @3,4",
+				"tianyu 申 @3,4",
+				"yangren 申 @3,4",
+				"tianzei 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 40,
+				"movingPositions": [
+					6
+				],
+				"datetime": "1937-11-12T01:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "40解 → 64未济",
+			"palace": "zhen 世2 应5",
+			"calendar": "丁丑 辛亥 癸卯 丁巳 | 农历 1937-10-10 | 立冬",
+			"kongWang": "辰巳",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阴 戊寅 wood sibling xuanwu  | 伏 庚子 water parent",
+				"2 阳 戊辰 earth wealth qinglong 世",
+				"3 阴 戊午 fire offspring zhuque",
+				"4 阳 庚午 fire offspring gouchen",
+				"5 阴 庚申 metal officer tengshe 应",
+				"6 阴动 庚戌 earth wealth baihu"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood sibling xuanwu",
+				"2 阳 戊辰 earth wealth qinglong 世",
+				"3 阴 戊午 fire offspring zhuque",
+				"4 阳 己酉 metal officer gouchen",
+				"5 阴 己未 earth wealth tengshe 应",
+				"6 阳 己巳 fire offspring baihu"
+			],
+			"shensha": [
+				"tianmu 寅 @1",
+				"tianer 申 @5",
+				"tianzei 辰 @2",
+				"sangche 午 @3,4",
+				"tianku 申 @5",
+				"tianyu 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 41,
+				"movingPositions": [],
+				"datetime": "2012-09-01T16:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "41损",
+			"palace": "gen 世3 应6",
+			"calendar": "壬辰 戊申 乙丑 壬午 | 农历 2012-7-16 | 处暑",
+			"kongWang": "戌亥",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳 丁巳 fire parent qinglong",
+				"2 阳 丁卯 wood officer zhuque",
+				"3 阴 丁丑 earth sibling gouchen 世 | 伏 丙申 metal offspring",
+				"4 阴 丙戌 earth sibling tengshe",
+				"5 阴 丙子 water wealth baihu",
+				"6 阳 丙寅 wood officer xuanwu 应"
+			],
+			"changedLines": null,
+			"shensha": [
+				"lushen 卯 @2",
+				"tianyi 子,申 @5",
+				"yuede 壬",
+				"tianmu 巳 @1",
+				"tianyu 巳 @1",
+				"sangche 卯 @2",
+				"baihu_sha 寅 @6",
+				"yangren 寅 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 42,
+				"movingPositions": [
+					4,
+					6
+				],
+				"datetime": "1942-06-05T07:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "42益 → 17随",
+			"palace": "xun 世3 应6",
+			"calendar": "壬午 乙巳 己丑 壬申 | 农历 1942-4-22 | 小满",
+			"kongWang": "午未",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳 庚子 water parent tengshe",
+				"2 阴 庚寅 wood sibling baihu",
+				"3 阴 庚辰 earth wealth xuanwu 世 | 伏 辛酉 metal officer",
+				"4 阴动 辛未 earth wealth qinglong",
+				"5 阳 辛巳 fire offspring zhuque",
+				"6 阳动 辛卯 wood sibling gouchen 应"
+			],
+			"changedLines": [
+				"1 阳 庚子 water parent tengshe",
+				"2 阴 庚寅 wood sibling baihu",
+				"3 阴 庚辰 earth wealth xuanwu 世",
+				"4 阳 丁亥 water parent qinglong",
+				"5 阳 丁酉 metal officer zhuque",
+				"6 阴 丁未 earth wealth gouchen 应"
+			],
+			"shensha": [
+				"tianyi 子,申 @1",
+				"tianyi_medical 未 @4",
+				"tianer 寅 @2",
+				"sangche 子 @1",
+				"zaisha 子 @1",
+				"tianyu 寅 @2",
+				"yangren 巳 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 43,
+				"movingPositions": [],
+				"datetime": "2030-03-21T21:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "43夬",
+			"palace": "kun 世5 应2",
+			"calendar": "庚戌 己卯 乙卯 丁亥 | 农历 2030-2-18 | 春分",
+			"kongWang": "子丑",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳 甲子 water wealth qinglong",
+				"2 阳 甲寅 wood officer zhuque 应 | 伏 乙巳 fire parent",
+				"3 阳 甲辰 earth sibling gouchen",
+				"4 阳 丁亥 water wealth tengshe",
+				"5 阳 丁酉 metal offspring baihu 世",
+				"6 阴 丁未 earth sibling xuanwu"
+			],
+			"changedLines": null,
+			"shensha": [
+				"tianyi 子,申 @1",
+				"tianyi_medical 亥 @4",
+				"xianchi 子 @1",
+				"tianmu 亥 @4",
+				"tianzei 子 @1",
+				"zaisha 子 @1",
+				"yangren 寅 @2",
+				"baihu_sha 酉 @5",
+				"sangche 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 44,
+				"movingPositions": [
+					4
+				],
+				"datetime": "1957-09-24T20:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "44姤 → 57巽",
+			"palace": "qian 世1 应4",
+			"calendar": "丁酉 己酉 己亥 壬申 | 农历 1957-闰8-1 | 秋分",
+			"kongWang": "辰巳",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴 辛丑 earth parent tengshe 世",
+				"2 阳 辛亥 water offspring baihu  | 伏 甲寅 wood wealth",
+				"3 阳 辛酉 metal sibling xuanwu",
+				"4 阳动 壬午 fire officer qinglong 应",
+				"5 阳 壬申 metal sibling zhuque",
+				"6 阳 壬戌 earth parent gouchen"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth parent tengshe 世",
+				"2 阳 辛亥 water offspring baihu",
+				"3 阳 辛酉 metal sibling xuanwu",
+				"4 阴 辛未 earth parent qinglong 应",
+				"5 阳 辛巳 fire officer zhuque",
+				"6 阳 辛卯 wood wealth gouchen"
+			],
+			"shensha": [
+				"tianyi_medical 丑 @1",
+				"wenchang 酉 @3",
+				"lushen 午 @4",
+				"tianyi 子,申 @5",
+				"tiande 月干",
+				"huagai 丑 @1",
+				"tianer 亥 @2",
+				"xianchi 午 @4",
+				"tianzei 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 45,
+				"movingPositions": [
+					5,
+					6
+				],
+				"datetime": "2003-07-06T17:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "45萃 → 35晋",
+			"palace": "dui 世2 应5",
+			"calendar": "癸未 戊午 辛巳 己丑 | 农历 2003-6-8 | 夏至",
+			"kongWang": "申酉",
+			"guaShen": "未@2",
+			"lines": [
+				"1 阴 乙未 earth parent baihu",
+				"2 阴 乙巳 fire officer xuanwu 世",
+				"3 阴 乙卯 wood wealth qinglong",
+				"4 阳 丁亥 water offspring zhuque",
+				"5 阳动 丁酉 metal sibling gouchen 应",
+				"6 阴动 丁未 earth parent tengshe"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth parent baihu",
+				"2 阴 乙巳 fire officer xuanwu 世",
+				"3 阴 乙卯 wood wealth qinglong",
+				"4 阳 己酉 metal sibling zhuque",
+				"5 阴 己未 earth parent gouchen 应",
+				"6 阳 己巳 fire officer tengshe"
+			],
+			"shensha": [
+				"tianyi_medical 巳 @2",
+				"lushen 酉 @5",
+				"huagai 未 @1,6",
+				"xianchi 卯 @3",
+				"yima 亥 @4",
+				"tianku 未 @1,6",
+				"wangwang 卯 @3",
+				"tianyu 亥 @4",
+				"tianzei 酉 @5",
+				"zaisha 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 46,
+				"movingPositions": [
+					3,
+					4,
+					5
+				],
+				"datetime": "2044-04-04T05:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "46升 → 47困",
+			"palace": "zhen 世4 应1",
+			"calendar": "甲子 戊辰 癸未 己未 | 农历 2044-3-7 | 清明",
+			"kongWang": "申酉",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阴 辛丑 earth wealth xuanwu 应",
+				"2 阳 辛亥 water parent qinglong  | 伏 庚寅 wood sibling",
+				"3 阳动 辛酉 metal officer zhuque",
+				"4 阴动 癸丑 earth wealth gouchen 世 | 伏 庚午 fire offspring",
+				"5 阴动 癸亥 water parent tengshe",
+				"6 阴 癸酉 metal officer baihu"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood sibling xuanwu 应",
+				"2 阳 戊辰 earth wealth qinglong",
+				"3 阴 戊午 fire offspring zhuque",
+				"4 阳 丁亥 water parent gouchen 世",
+				"5 阳 丁酉 metal officer tengshe",
+				"6 阴 丁未 earth wealth baihu"
+			],
+			"shensha": [
+				"tianyi_medical 丑 @1,4",
+				"tianmu 亥 @2,5",
+				"xianchi 酉 @3,6",
+				"tianzei 亥 @2,5",
+				"yangren 亥 @2,5",
+				"sangche 酉 @3,6",
+				"tianku 酉 @3,6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 47,
+				"movingPositions": [
+					4,
+					6
+				],
+				"datetime": "1978-04-23T14:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "47困 → 59涣",
+			"palace": "dui 世1 应4",
+			"calendar": "戊午 丙辰 乙卯 癸未 | 农历 1978-3-17 | 谷雨",
+			"kongWang": "子丑",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴 戊寅 wood wealth qinglong 世",
+				"2 阳 戊辰 earth parent zhuque",
+				"3 阴 戊午 fire officer gouchen",
+				"4 阳动 丁亥 water offspring tengshe 应",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴动 丁未 earth parent xuanwu"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood wealth qinglong 世",
+				"2 阳 戊辰 earth parent zhuque",
+				"3 阴 戊午 fire officer gouchen",
+				"4 阴 辛未 earth parent tengshe 应",
+				"5 阳 辛巳 fire officer baihu",
+				"6 阳 辛卯 wood wealth xuanwu"
+			],
+			"shensha": [
+				"wenchang 午 @3",
+				"tianmu 亥 @4",
+				"xianchi 酉 @5",
+				"yangren 寅 @1",
+				"tianzei 亥 @4",
+				"sangche 酉 @5",
+				"tianku 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 48,
+				"movingPositions": [
+					5
+				],
+				"datetime": "2049-07-16T23:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "48井 → 46升",
+			"palace": "zhen 世5 应2",
+			"calendar": "己巳 辛未 壬辰 壬子 | 农历 2049-6-17 | 小暑",
+			"kongWang": "午未",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阴 辛丑 earth wealth xuanwu",
+				"2 阳 辛亥 water parent qinglong 应 | 伏 庚寅 wood sibling",
+				"3 阳 辛酉 metal officer zhuque",
+				"4 阴 戊申 metal officer gouchen  | 伏 庚午 fire offspring",
+				"5 阳动 戊戌 earth wealth tengshe 世",
+				"6 阴 戊子 water parent baihu"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth wealth xuanwu",
+				"2 阳 辛亥 water parent qinglong 应",
+				"3 阳 辛酉 metal officer zhuque",
+				"4 阴 癸丑 earth wealth gouchen",
+				"5 阴 癸亥 water parent tengshe 世",
+				"6 阴 癸酉 metal officer baihu"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"lushen 亥 @2",
+				"huagai 丑 @1",
+				"tianmu 申 @4",
+				"xianchi 子 @6",
+				"baihu_sha 丑 @1",
+				"tianku 申 @4",
+				"tianyu 申 @4",
+				"tianzei 申 @4",
+				"sangche 子 @6",
+				"yangren 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 49,
+				"movingPositions": [
+					3,
+					5,
+					6
+				],
+				"datetime": "2020-05-17T23:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "49革 → 21噬嗑",
+			"palace": "kan 世4 应1",
+			"calendar": "庚子 辛巳 辛酉 壬辰 | 农历 2020-4-26 | 立夏",
+			"kongWang": "子丑",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳 己卯 wood offspring baihu 应",
+				"2 阴 己丑 earth officer xuanwu",
+				"3 阳动 己亥 water sibling qinglong  | 伏 戊午 fire wealth",
+				"4 阳 丁亥 water sibling zhuque 世",
+				"5 阳动 丁酉 metal parent gouchen",
+				"6 阴动 丁未 earth officer tengshe"
+			],
+			"changedLines": [
+				"1 阳 庚子 water sibling baihu 应",
+				"2 阴 庚寅 wood offspring xuanwu",
+				"3 阴 庚辰 earth officer qinglong",
+				"4 阳 己酉 metal parent zhuque 世",
+				"5 阴 己未 earth officer gouchen",
+				"6 阳 己巳 fire wealth tengshe"
+			],
+			"shensha": [
+				"tianxi 丑 @2",
+				"lushen 酉 @5",
+				"tianyi_medical 未 @6",
+				"yuede 庚",
+				"yima 亥 @3,4",
+				"baihu_sha 亥 @3,4",
+				"wangwang 亥 @3,4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 50,
+				"movingPositions": [
+					4
+				],
+				"datetime": "1943-08-01T15:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "50鼎 → 18蛊",
+			"palace": "li 世2 应5",
+			"calendar": "癸未 己未 辛卯 庚子 | 农历 1943-7-1 | 大暑",
+			"kongWang": "午未",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阴 辛丑 earth offspring baihu  | 伏 己卯 wood parent",
+				"2 阳 辛亥 water officer xuanwu 世",
+				"3 阳 辛酉 metal wealth qinglong",
+				"4 阳动 己酉 metal wealth zhuque",
+				"5 阴 己未 earth offspring gouchen 应",
+				"6 阳 己巳 fire sibling tengshe"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth offspring baihu",
+				"2 阳 辛亥 water officer xuanwu 世",
+				"3 阳 辛酉 metal wealth qinglong",
+				"4 阴 丙戌 earth offspring zhuque",
+				"5 阴 丙子 water officer gouchen 应",
+				"6 阳 丙寅 wood parent tengshe"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"lushen 酉 @3,4",
+				"huagai 未 @5",
+				"yima 巳 @6",
+				"baihu_sha 丑 @1",
+				"zaisha 酉 @3,4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 51,
+				"movingPositions": [
+					1,
+					3,
+					5
+				],
+				"datetime": "2025-10-03T18:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "51震 → 31咸",
+			"palace": "zhen 世6 应3",
+			"calendar": "乙巳 乙酉 乙巳 丙戌 | 农历 2025-8-12 | 秋分",
+			"kongWang": "寅卯",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阳动 庚子 water parent qinglong",
+				"2 阴 庚寅 wood sibling zhuque",
+				"3 阴动 庚辰 earth wealth gouchen 应",
+				"4 阳 庚午 fire offspring tengshe",
+				"5 阴动 庚申 metal officer baihu",
+				"6 阴 庚戌 earth wealth xuanwu 世"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth wealth qinglong",
+				"2 阴 丙午 fire offspring zhuque",
+				"3 阳 丙申 metal officer gouchen 应",
+				"4 阳 丁亥 water parent tengshe",
+				"5 阳 丁酉 metal officer baihu",
+				"6 阴 丁未 earth wealth xuanwu 世"
+			],
+			"shensha": [
+				"tianyi 子,申 @1,5",
+				"tianxi 辰 @3",
+				"wenchang 午 @4",
+				"xianchi 午 @4",
+				"wangwang 子 @1",
+				"tianyu 寅 @2",
+				"yangren 寅 @2",
+				"tianzei 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 52,
+				"movingPositions": [
+					2,
+					3
+				],
+				"datetime": "1985-12-04T07:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "52艮 → 4蒙",
+			"palace": "gen 世6 应3",
+			"calendar": "乙丑 丁亥 丁丑 甲辰 | 农历 1985-10-23 | 小雪",
+			"kongWang": "申酉",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阴 丙辰 earth sibling zhuque",
+				"2 阴动 丙午 fire parent gouchen",
+				"3 阳动 丙申 metal offspring tengshe 应",
+				"4 阴 丙戌 earth sibling baihu",
+				"5 阴 丙子 water wealth xuanwu",
+				"6 阳 丙寅 wood officer qinglong 世"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood officer zhuque",
+				"2 阳 戊辰 earth sibling gouchen",
+				"3 阴 戊午 fire parent tengshe 应",
+				"4 阴 丙戌 earth sibling baihu",
+				"5 阴 丙子 water wealth xuanwu",
+				"6 阳 丙寅 wood officer qinglong 世"
+			],
+			"shensha": [
+				"lushen 午 @2",
+				"tiande 月干",
+				"tianer 申 @3",
+				"xianchi 子 @5",
+				"tianmu 寅 @6",
+				"tianzei 辰 @1",
+				"sangche 午 @2",
+				"tianku 申 @3",
+				"tianyu 申 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 53,
+				"movingPositions": [
+					1,
+					2
+				],
+				"datetime": "2005-08-18T03:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "53渐 → 9小畜",
+			"palace": "gen 世3 应6",
+			"calendar": "乙酉 甲申 甲戌 庚午 | 农历 2005-7-14 | 立秋",
+			"kongWang": "申酉",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阴动 丙辰 earth sibling qinglong",
+				"2 阴动 丙午 fire parent zhuque",
+				"3 阳 丙申 metal offspring gouchen 世",
+				"4 阴 辛未 earth sibling tengshe",
+				"5 阳 辛巳 fire parent baihu  | 伏 丙子 water wealth",
+				"6 阳 辛卯 wood officer xuanwu 应"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth qinglong",
+				"2 阳 甲寅 wood officer zhuque",
+				"3 阳 甲辰 earth sibling gouchen 世",
+				"4 阴 辛未 earth sibling tengshe",
+				"5 阳 辛巳 fire parent baihu",
+				"6 阳 辛卯 wood officer xuanwu 应"
+			],
+			"shensha": [
+				"tianxi 辰 @1",
+				"tianyi 丑,未 @4",
+				"wenchang 巳 @5",
+				"yima 申 @3",
+				"tianmu 巳 @5",
+				"tianzei 未 @4",
+				"tianyu 巳 @5",
+				"sangche 卯 @6",
+				"yangren 卯 @6",
+				"zaisha 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 54,
+				"movingPositions": [
+					4,
+					5,
+					6
+				],
+				"datetime": "1987-11-21T12:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "54归妹 → 61中孚",
+			"palace": "dui 世3 应6",
+			"calendar": "丁卯 辛亥 甲戌 戊辰 | 农历 1987-10-1 | 立冬",
+			"kongWang": "申酉",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳 丁巳 fire officer qinglong",
+				"2 阳 丁卯 wood wealth zhuque",
+				"3 阴 丁丑 earth parent gouchen 世",
+				"4 阳动 庚午 fire officer tengshe  | 伏 丁亥 water offspring",
+				"5 阴动 庚申 metal sibling baihu",
+				"6 阴动 庚戌 earth parent xuanwu 应"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire officer qinglong",
+				"2 阳 丁卯 wood wealth zhuque",
+				"3 阴 丁丑 earth parent gouchen 世",
+				"4 阴 辛未 earth parent tengshe",
+				"5 阳 辛巳 fire officer baihu",
+				"6 阳 辛卯 wood wealth xuanwu 应"
+			],
+			"shensha": [
+				"tianyi_medical 巳 @1",
+				"wenchang 巳 @1",
+				"tianyi 丑,未 @3",
+				"yuede 甲",
+				"tianer 申 @5",
+				"yima 申 @5",
+				"baihu_sha 巳 @1",
+				"yangren 卯 @2",
+				"sangche 午 @4",
+				"tianku 申 @5",
+				"tianyu 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 55,
+				"movingPositions": [
+					2
+				],
+				"datetime": "1962-08-10T06:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "55丰 → 34大壮",
+			"palace": "kan 世5 应2",
+			"calendar": "壬寅 戊申 庚辰 庚辰 | 农历 1962-7-11 | 立秋",
+			"kongWang": "申酉",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阳 己卯 wood offspring baihu",
+				"2 阴动 己丑 earth officer xuanwu 应",
+				"3 阳 己亥 water sibling qinglong",
+				"4 阳 庚午 fire wealth zhuque",
+				"5 阴 庚申 metal parent gouchen 世",
+				"6 阴 庚戌 earth officer tengshe"
+			],
+			"changedLines": [
+				"1 阳 甲子 water sibling baihu",
+				"2 阳 甲寅 wood offspring xuanwu 应",
+				"3 阳 甲辰 earth officer qinglong",
+				"4 阳 庚午 fire wealth zhuque",
+				"5 阴 庚申 metal parent gouchen 世",
+				"6 阴 庚戌 earth officer tengshe"
+			],
+			"shensha": [
+				"tianyi 丑,未 @2",
+				"tianyi_medical 亥 @3",
+				"wenchang 亥 @3",
+				"lushen 申 @5",
+				"yuede 壬",
+				"tianer 亥 @3",
+				"huagai 戌 @6",
+				"sangche 卯 @1"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 56,
+				"movingPositions": [],
+				"datetime": "2031-02-23T18:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "56旅",
+			"palace": "li 世1 应4",
+			"calendar": "辛亥 庚寅 乙未 丁丑 | 农历 2031-2-4 | 雨水",
+			"kongWang": "辰巳",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴 丙辰 earth offspring qinglong 世 | 伏 己卯 wood parent",
+				"2 阴 丙午 fire sibling zhuque",
+				"3 阳 丙申 metal wealth gouchen  | 伏 己亥 water officer",
+				"4 阳 己酉 metal wealth tengshe 应",
+				"5 阴 己未 earth offspring baihu",
+				"6 阳 己巳 fire sibling xuanwu"
+			],
+			"changedLines": null,
+			"shensha": [
+				"wenchang 午 @2",
+				"tianyi 子,申 @3",
+				"huagai 未 @5",
+				"tianer 巳 @6",
+				"yima 巳 @6",
+				"baihu_sha 申 @3",
+				"sangche 酉 @4",
+				"zaisha 酉 @4",
+				"tianku 未 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 57,
+				"movingPositions": [
+					1
+				],
+				"datetime": "1993-11-14T05:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "57巽 → 9小畜",
+			"palace": "xun 世6 应3",
+			"calendar": "癸酉 癸亥 己亥 甲子 | 农历 1993-10-1 | 立冬",
+			"kongWang": "辰巳",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阴动 辛丑 earth wealth tengshe",
+				"2 阳 辛亥 water parent baihu",
+				"3 阳 辛酉 metal officer xuanwu 应",
+				"4 阴 辛未 earth wealth qinglong",
+				"5 阳 辛巳 fire offspring zhuque",
+				"6 阳 辛卯 wood sibling gouchen 世"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent tengshe",
+				"2 阳 甲寅 wood sibling baihu",
+				"3 阳 甲辰 earth wealth xuanwu 应",
+				"4 阴 辛未 earth wealth qinglong",
+				"5 阳 辛巳 fire offspring zhuque",
+				"6 阳 辛卯 wood sibling gouchen 世"
+			],
+			"shensha": [
+				"wenchang 酉 @3",
+				"tianxi 未 @4",
+				"tianyi_medical 巳 @5",
+				"huagai 丑 @1",
+				"yima 巳 @5",
+				"wangwang 未 @4",
+				"baihu_sha 巳 @5",
+				"yangren 巳 @5",
+				"zaisha 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 58,
+				"movingPositions": [
+					3,
+					6
+				],
+				"datetime": "1988-03-19T17:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "58兑 → 1乾",
+			"palace": "dui 世6 应3",
+			"calendar": "戊辰 乙卯 甲戌 乙丑 | 农历 1988-2-3 | 惊蛰",
+			"kongWang": "申酉",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阳 丁巳 fire officer qinglong",
+				"2 阳 丁卯 wood wealth zhuque",
+				"3 阴动 丁丑 earth parent gouchen 应",
+				"4 阳 丁亥 water offspring tengshe",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴动 丁未 earth parent xuanwu 世"
+			],
+			"changedLines": [
+				"1 阳 甲子 water offspring qinglong",
+				"2 阳 甲寅 wood wealth zhuque",
+				"3 阳 甲辰 earth parent gouchen 应",
+				"4 阳 壬午 fire officer tengshe",
+				"5 阳 壬申 metal sibling baihu",
+				"6 阳 壬戌 earth parent xuanwu 世"
+			],
+			"shensha": [
+				"wenchang 巳 @1",
+				"tianyi 丑,未 @3,6",
+				"tianyi_medical 亥 @4",
+				"yuede 甲",
+				"tianer 巳 @1",
+				"tianmu 亥 @4",
+				"wangwang 巳 @1",
+				"yangren 卯 @2",
+				"baihu_sha 酉 @5",
+				"sangche 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 59,
+				"movingPositions": [],
+				"datetime": "1967-12-28T14:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "59涣",
+			"palace": "li 世5 应2",
+			"calendar": "丁未 壬子 丙寅 己亥 | 农历 1967-11-27 | 冬至",
+			"kongWang": "戌亥",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阴 戊寅 wood parent zhuque",
+				"2 阳 戊辰 earth offspring gouchen 应",
+				"3 阴 戊午 fire sibling tengshe  | 伏 己亥 water officer",
+				"4 阴 辛未 earth offspring baihu  | 伏 己酉 metal wealth",
+				"5 阳 辛巳 fire sibling xuanwu 世",
+				"6 阳 辛卯 wood parent qinglong"
+			],
+			"changedLines": null,
+			"shensha": [
+				"tianxi 未 @4",
+				"lushen 巳 @5",
+				"tianyi_medical 卯 @6",
+				"yuede 壬",
+				"tianmu 寅 @1",
+				"huagai 未 @4",
+				"baihu_sha 午 @3",
+				"sangche 午 @3",
+				"yangren 午 @3",
+				"tianyu 巳 @5",
+				"tianzei 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 60,
+				"movingPositions": [
+					3
+				],
+				"datetime": "1968-03-04T18:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "60节 → 5需",
+			"palace": "kan 世1 应4",
+			"calendar": "戊申 甲寅 癸酉 壬戌 | 农历 1968-2-6 | 雨水",
+			"kongWang": "戌亥",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 丁巳 fire wealth xuanwu 世",
+				"2 阳 丁卯 wood offspring qinglong",
+				"3 阴动 丁丑 earth officer zhuque",
+				"4 阴 戊申 metal parent gouchen 应",
+				"5 阳 戊戌 earth officer tengshe",
+				"6 阴 戊子 water sibling baihu"
+			],
+			"changedLines": [
+				"1 阳 甲子 water sibling xuanwu 世",
+				"2 阳 甲寅 wood offspring qinglong",
+				"3 阳 甲辰 earth officer zhuque",
+				"4 阴 戊申 metal parent gouchen 应",
+				"5 阳 戊戌 earth officer tengshe",
+				"6 阴 戊子 water sibling baihu"
+			],
+			"shensha": [
+				"tianyi 卯,巳 @1,2",
+				"tianyi_medical 卯 @2",
+				"wenchang 卯 @2",
+				"tianxi 戌 @5",
+				"lushen 子 @6",
+				"tiande 月干",
+				"tianer 巳 @1",
+				"xianchi 卯 @2",
+				"tianzei 丑 @3",
+				"baihu_sha 申 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 61,
+				"movingPositions": [
+					3,
+					5
+				],
+				"datetime": "1965-03-10T19:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "61中孚 → 26大畜",
+			"palace": "gen 世4 应1",
+			"calendar": "乙巳 己卯 甲子 丙寅 | 农历 1965-2-9 | 惊蛰",
+			"kongWang": "戌亥",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳 丁巳 fire parent qinglong 应",
+				"2 阳 丁卯 wood officer zhuque",
+				"3 阴动 丁丑 earth sibling gouchen  | 伏 丙申 metal offspring",
+				"4 阴 辛未 earth sibling tengshe 世",
+				"5 阳动 辛巳 fire parent baihu  | 伏 丙子 water wealth",
+				"6 阳 辛卯 wood officer xuanwu"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth qinglong 应",
+				"2 阳 甲寅 wood officer zhuque",
+				"3 阳 甲辰 earth sibling gouchen",
+				"4 阴 丙戌 earth sibling tengshe 世",
+				"5 阴 丙子 water wealth baihu",
+				"6 阳 丙寅 wood officer xuanwu"
+			],
+			"shensha": [
+				"wenchang 巳 @1,5",
+				"tianyi 丑,未 @3,4",
+				"yuede 甲",
+				"tianer 巳 @1,5",
+				"huagai 丑 @3",
+				"wangwang 巳 @1,5",
+				"yangren 卯 @2,6",
+				"zaisha 卯 @2,6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 62,
+				"movingPositions": [
+					5
+				],
+				"datetime": "2031-09-21T14:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "62小过 → 31咸",
+			"palace": "dui 世4 应1",
+			"calendar": "辛亥 丁酉 甲子 辛未 | 农历 2031-8-5 | 白露",
+			"kongWang": "戌亥",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阴 丙辰 earth parent qinglong 应",
+				"2 阴 丙午 fire officer zhuque  | 伏 丁卯 wood wealth",
+				"3 阳 丙申 metal sibling gouchen",
+				"4 阳 庚午 fire officer tengshe 世 | 伏 丁亥 water offspring",
+				"5 阴动 庚申 metal sibling baihu",
+				"6 阴 庚戌 earth parent xuanwu"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth parent qinglong 应",
+				"2 阴 丙午 fire officer zhuque",
+				"3 阳 丙申 metal sibling gouchen",
+				"4 阳 丁亥 water offspring tengshe 世",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu"
+			],
+			"shensha": [
+				"tianxi 辰 @1",
+				"xianchi 午 @2,4",
+				"tianzei 午 @2,4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 63,
+				"movingPositions": [
+					4
+				],
+				"datetime": "1945-06-24T03:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "63既济 → 49革",
+			"palace": "kan 世3 应6",
+			"calendar": "乙酉 壬午 甲子 庚午 | 农历 1945-5-15 | 夏至",
+			"kongWang": "戌亥",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳 己卯 wood offspring qinglong",
+				"2 阴 己丑 earth officer zhuque",
+				"3 阳 己亥 water sibling gouchen 世 | 伏 戊午 fire wealth",
+				"4 阴动 戊申 metal parent tengshe",
+				"5 阳 戊戌 earth officer baihu",
+				"6 阴 戊子 water sibling xuanwu 应"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood offspring qinglong",
+				"2 阴 己丑 earth officer zhuque",
+				"3 阳 己亥 water sibling gouchen 世",
+				"4 阳 丁亥 water sibling tengshe",
+				"5 阳 丁酉 metal parent baihu",
+				"6 阴 丁未 earth officer xuanwu 应"
+			],
+			"shensha": [
+				"tianxi 丑 @2",
+				"tianyi 丑,未 @2",
+				"xianchi 卯 @1",
+				"huagai 丑 @2",
+				"tianmu 申 @4",
+				"wangwang 卯 @1",
+				"yangren 卯 @1",
+				"zaisha 卯 @1",
+				"tianyu 亥 @3",
+				"baihu_sha 子 @6",
+				"sangche 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 64,
+				"movingPositions": [],
+				"datetime": "1958-09-18T07:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "64未济",
+			"palace": "li 世3 应6",
+			"calendar": "戊戌 辛酉 戊戌 庚申 | 农历 1958-8-6 | 白露",
+			"kongWang": "辰巳",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴 戊寅 wood parent gouchen",
+				"2 阳 戊辰 earth offspring tengshe",
+				"3 阴 戊午 fire sibling baihu 世 | 伏 己亥 water officer",
+				"4 阳 己酉 metal wealth xuanwu",
+				"5 阴 己未 earth offspring qinglong",
+				"6 阳 己巳 fire sibling zhuque 应"
+			],
+			"changedLines": null,
+			"shensha": [
+				"tianxi 辰 @2",
+				"tianyi 丑,未 @5",
+				"lushen 巳 @6",
+				"xianchi 午 @3",
+				"tianmu 巳 @6",
+				"tianyu 寅 @1",
+				"tianzei 午 @3",
+				"yangren 午 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					7,
+					8,
+					6,
+					8,
+					8,
+					8
+				],
+				"datetime": "1947-08-16T23:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "24复 → 36明夷",
+			"palace": "kun 世1 应4",
+			"calendar": "丁亥 戊申 戊辰 丙辰 | 农历 1947-7-2 | 立秋",
+			"kongWang": "戌亥",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 庚子 water wealth gouchen 世",
+				"2 阴 庚寅 wood officer tengshe  | 伏 乙巳 fire parent",
+				"3 阴动 庚辰 earth sibling baihu",
+				"4 阴 癸丑 earth sibling xuanwu 应",
+				"5 阴 癸亥 water wealth qinglong",
+				"6 阴 癸酉 metal offspring zhuque"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood officer gouchen 世",
+				"2 阴 己丑 earth sibling tengshe",
+				"3 阳 己亥 water wealth baihu",
+				"4 阴 癸丑 earth sibling xuanwu 应",
+				"5 阴 癸亥 water wealth qinglong",
+				"6 阴 癸酉 metal offspring zhuque"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"tianyi 丑,未 @4",
+				"tianyi_medical 亥 @5",
+				"yima 寅 @2",
+				"tianer 亥 @5",
+				"xianchi 酉 @6",
+				"baihu_sha 寅 @2",
+				"tianku 酉 @6",
+				"wangwang 酉 @6",
+				"zaisha 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					151,
+					712,
+					41
+				],
+				"datetime": "1957-02-19T21:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "23剥 → 35晋",
+			"palace": "qian 世5 应2",
+			"calendar": "丁酉 壬寅 壬戌 辛亥 | 农历 1957-1-20 | 雨水",
+			"kongWang": "子丑",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阴 乙未 earth parent xuanwu",
+				"2 阴 乙巳 fire officer qinglong 应",
+				"3 阴 乙卯 wood wealth zhuque",
+				"4 阴动 丙戌 earth parent gouchen",
+				"5 阴 丙子 water offspring tengshe 世 | 伏 壬申 metal sibling",
+				"6 阳 丙寅 wood wealth baihu"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth parent xuanwu",
+				"2 阴 乙巳 fire officer qinglong 应",
+				"3 阴 乙卯 wood wealth zhuque",
+				"4 阳 己酉 metal sibling gouchen",
+				"5 阴 己未 earth parent tengshe 世",
+				"6 阳 己巳 fire officer baihu"
+			],
+			"shensha": [
+				"tianyi 卯,巳 @2,3",
+				"tianyi_medical 卯 @3",
+				"tianxi 戌 @4",
+				"wenchang 寅 @6",
+				"tianer 巳 @2",
+				"xianchi 卯 @3",
+				"tianku 未 @1",
+				"zaisha 卯 @3",
+				"yangren 子 @5",
+				"wangwang 寅 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "2013-11-27T14:00:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "14大有 → 38睽",
+			"palace": "qian 世3 应6",
+			"calendar": "癸巳 癸亥 丁酉 辛亥 | 农历 2013-10-25 | 小雪",
+			"kongWang": "辰巳",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳 甲子 water offspring zhuque",
+				"2 阳 甲寅 wood wealth gouchen",
+				"3 阳动 甲辰 earth parent tengshe 世",
+				"4 阳 己酉 metal sibling baihu",
+				"5 阴 己未 earth parent xuanwu",
+				"6 阳 己巳 fire officer qinglong 应"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire officer zhuque",
+				"2 阳 丁卯 wood wealth gouchen",
+				"3 阴 丁丑 earth parent tengshe 世",
+				"4 阳 己酉 metal sibling baihu",
+				"5 阴 己未 earth parent xuanwu",
+				"6 阳 己巳 fire officer qinglong 应"
+			],
+			"shensha": [
+				"tianyi 酉,亥 @4",
+				"wenchang 酉 @4",
+				"tianxi 未 @5",
+				"tianyi_medical 巳 @6",
+				"xianchi 子 @1",
+				"tianmu 寅 @2",
+				"tianzei 辰 @3",
+				"wangwang 未 @5",
+				"baihu_sha 巳 @6",
+				"yangren 巳 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					}
+				],
+				"datetime": "1976-02-02T22:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "10履",
+			"palace": "gen 世5 应2",
+			"calendar": "乙卯 己丑 甲申 乙亥 | 农历 1976-1-3 | 大寒",
+			"kongWang": "午未",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳 丁巳 fire parent qinglong",
+				"2 阳 丁卯 wood officer zhuque 应",
+				"3 阴 丁丑 earth sibling gouchen",
+				"4 阳 壬午 fire parent tengshe",
+				"5 阳 壬申 metal offspring baihu 世 | 伏 丙子 water wealth",
+				"6 阳 壬戌 earth sibling xuanwu"
+			],
+			"changedLines": null,
+			"shensha": [
+				"wenchang 巳 @1",
+				"tianyi 丑,未 @3",
+				"xianchi 午 @4",
+				"tianer 申 @5",
+				"yangren 卯 @2",
+				"wangwang 丑 @3",
+				"sangche 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					6,
+					7,
+					8,
+					6,
+					9,
+					9
+				],
+				"datetime": "2044-09-28T08:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "59涣 → 54归妹",
+			"palace": "li 世5 应2",
+			"calendar": "甲子 癸酉 庚辰 庚辰 | 农历 2044-8-8 | 秋分",
+			"kongWang": "申酉",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阴动 戊寅 wood parent baihu",
+				"2 阳 戊辰 earth offspring xuanwu 应",
+				"3 阴 戊午 fire sibling qinglong  | 伏 己亥 water officer",
+				"4 阴动 辛未 earth offspring zhuque  | 伏 己酉 metal wealth",
+				"5 阳动 辛巳 fire sibling gouchen 世",
+				"6 阳动 辛卯 wood parent tengshe"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire sibling baihu",
+				"2 阳 丁卯 wood parent xuanwu 应",
+				"3 阴 丁丑 earth offspring qinglong",
+				"4 阳 庚午 fire sibling zhuque",
+				"5 阴 庚申 metal wealth gouchen 世",
+				"6 阴 庚戌 earth offspring tengshe"
+			],
+			"shensha": [
+				"tianxi 辰 @2",
+				"tianyi 丑,未 @4",
+				"yuede 庚",
+				"yima 寅 @1",
+				"huagai 辰 @2",
+				"xianchi 午 @3",
+				"tianmu 巳 @5",
+				"tianyu 寅 @1",
+				"tianzei 午 @3",
+				"zaisha 午 @3",
+				"baihu_sha 卯 @6",
+				"sangche 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					668,
+					806,
+					37
+				],
+				"datetime": "1945-01-20T22:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "40解 → 47困",
+			"palace": "zhen 世2 应5",
+			"calendar": "甲申 丁丑 庚寅 庚辰 | 农历 1944-12-8 | 大寒",
+			"kongWang": "午未",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阴 戊寅 wood sibling baihu  | 伏 庚子 water parent",
+				"2 阳 戊辰 earth wealth xuanwu 世",
+				"3 阴 戊午 fire offspring qinglong",
+				"4 阳 庚午 fire offspring zhuque",
+				"5 阴动 庚申 metal officer gouchen 应",
+				"6 阴 庚戌 earth wealth tengshe"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood sibling baihu",
+				"2 阳 戊辰 earth wealth xuanwu 世",
+				"3 阴 戊午 fire offspring qinglong",
+				"4 阳 丁亥 water parent zhuque",
+				"5 阳 丁酉 metal officer gouchen 应",
+				"6 阴 丁未 earth wealth tengshe"
+			],
+			"shensha": [
+				"lushen 申 @5",
+				"yuede 庚",
+				"tianmu 寅 @1",
+				"huagai 辰 @2",
+				"xianchi 午 @3,4",
+				"tianer 申 @5",
+				"yima 申 @5",
+				"tianyu 寅 @1",
+				"tianzei 寅 @1",
+				"sangche 午 @3,4",
+				"zaisha 午 @3,4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1978-05-22T00:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "57巽 → 59涣",
+			"palace": "xun 世6 应3",
+			"calendar": "戊午 丁巳 甲申 戊辰 | 农历 1978-4-16 | 小满",
+			"kongWang": "午未",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阴 辛丑 earth wealth qinglong",
+				"2 阳 辛亥 water parent zhuque",
+				"3 阳动 辛酉 metal officer gouchen 应",
+				"4 阴 辛未 earth wealth tengshe",
+				"5 阳 辛巳 fire offspring baihu",
+				"6 阳 辛卯 wood sibling xuanwu 世"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood sibling qinglong",
+				"2 阳 戊辰 earth wealth zhuque",
+				"3 阴 戊午 fire offspring gouchen 应",
+				"4 阴 辛未 earth wealth tengshe",
+				"5 阳 辛巳 fire offspring baihu",
+				"6 阳 辛卯 wood sibling xuanwu 世"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"tianyi 丑,未 @1,4",
+				"tianyi_medical 未 @4",
+				"wenchang 巳 @5",
+				"baihu_sha 亥 @2",
+				"wangwang 亥 @2",
+				"yangren 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": true
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					}
+				],
+				"datetime": "2034-09-25T06:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "47困 → 49革",
+			"palace": "dui 世1 应4",
+			"calendar": "甲寅 癸酉 甲申 戊辰 | 农历 2034-8-13 | 秋分",
+			"kongWang": "午未",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴动 戊寅 wood wealth qinglong 世",
+				"2 阳动 戊辰 earth parent zhuque",
+				"3 阴动 戊午 fire officer gouchen",
+				"4 阳 丁亥 water offspring tengshe 应",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood wealth qinglong 世",
+				"2 阴 己丑 earth parent zhuque",
+				"3 阳 己亥 water offspring gouchen",
+				"4 阳 丁亥 water offspring tengshe 应",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu"
+			],
+			"shensha": [
+				"lushen 寅 @1",
+				"tianxi 辰 @2",
+				"tianyi 丑,未 @6",
+				"yima 寅 @1",
+				"xianchi 午 @3",
+				"tianer 亥 @4",
+				"tianyu 寅 @1",
+				"tianzei 午 @3"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					7,
+					6,
+					6,
+					7,
+					9,
+					7
+				],
+				"datetime": "1971-06-22T02:00:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "25无妄 → 14大有",
+			"palace": "xun 世4 应1",
+			"calendar": "辛亥 甲午 丁丑 辛亥 | 农历 1971-5-29 | 夏至",
+			"kongWang": "申酉",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳 庚子 water parent zhuque 应",
+				"2 阴动 庚寅 wood sibling gouchen",
+				"3 阴动 庚辰 earth wealth tengshe",
+				"4 阳 壬午 fire offspring baihu 世",
+				"5 阳动 壬申 metal officer xuanwu",
+				"6 阳 壬戌 earth wealth qinglong"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent zhuque 应",
+				"2 阳 甲寅 wood sibling gouchen",
+				"3 阳 甲辰 earth wealth tengshe",
+				"4 阳 己酉 metal officer baihu 世",
+				"5 阴 己未 earth wealth xuanwu",
+				"6 阳 己巳 fire offspring qinglong"
+			],
+			"shensha": [
+				"lushen 午 @4",
+				"tianer 寅 @2",
+				"tianmu 申 @5",
+				"baihu_sha 子 @1",
+				"sangche 子 @1"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					445,
+					965,
+					43
+				],
+				"datetime": "1973-03-24T10:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "57巽 → 9小畜",
+			"palace": "xun 世6 应3",
+			"calendar": "癸丑 乙卯 己未 癸酉 | 农历 1973-2-20 | 春分",
+			"kongWang": "子丑",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阴动 辛丑 earth wealth tengshe",
+				"2 阳 辛亥 water parent baihu",
+				"3 阳 辛酉 metal officer xuanwu 应",
+				"4 阴 辛未 earth wealth qinglong",
+				"5 阳 辛巳 fire offspring zhuque",
+				"6 阳 辛卯 wood sibling gouchen 世"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent tengshe",
+				"2 阳 甲寅 wood sibling baihu",
+				"3 阳 甲辰 earth wealth xuanwu 应",
+				"4 阴 辛未 earth wealth qinglong",
+				"5 阳 辛巳 fire offspring zhuque",
+				"6 阳 辛卯 wood sibling gouchen 世"
+			],
+			"shensha": [
+				"tianyi_medical 亥 @2",
+				"wenchang 酉 @3",
+				"huagai 丑 @1",
+				"tianmu 亥 @2",
+				"tianer 巳 @5",
+				"yima 巳 @5",
+				"baihu_sha 酉 @3",
+				"sangche 酉 @3",
+				"wangwang 巳 @5",
+				"yangren 巳 @5",
+				"zaisha 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1961-04-04T20:30:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "47困 → 6讼",
+			"palace": "dui 世1 应4",
+			"calendar": "辛丑 辛卯 戊辰 甲寅 | 农历 1961-2-20 | 春分",
+			"kongWang": "戌亥",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴 戊寅 wood wealth gouchen 世",
+				"2 阳 戊辰 earth parent tengshe",
+				"3 阴 戊午 fire officer baihu",
+				"4 阳 丁亥 water offspring xuanwu 应",
+				"5 阳 丁酉 metal sibling qinglong",
+				"6 阴动 丁未 earth parent zhuque"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood wealth gouchen 世",
+				"2 阳 戊辰 earth parent tengshe",
+				"3 阴 戊午 fire officer baihu",
+				"4 阳 壬午 fire officer xuanwu 应",
+				"5 阳 壬申 metal sibling qinglong",
+				"6 阳 壬戌 earth parent zhuque"
+			],
+			"shensha": [
+				"tianyi_medical 亥 @4",
+				"tianyi 丑,未 @6",
+				"yima 寅 @1",
+				"tianmu 亥 @4",
+				"yangren 午 @3",
+				"baihu_sha 酉 @5",
+				"sangche 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					}
+				],
+				"datetime": "2025-08-09T15:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "36明夷 → 22贲",
+			"palace": "kan 世4 应1",
+			"calendar": "乙巳 甲申 庚戌 甲申 | 农历 2025-闰6-16 | 立秋",
+			"kongWang": "寅卯",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳 己卯 wood offspring baihu 应",
+				"2 阴 己丑 earth officer xuanwu",
+				"3 阳 己亥 water sibling qinglong  | 伏 戊午 fire wealth",
+				"4 阴 癸丑 earth officer zhuque 世",
+				"5 阴 癸亥 water sibling gouchen",
+				"6 阴动 癸酉 metal parent tengshe"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood offspring baihu 应",
+				"2 阴 己丑 earth officer xuanwu",
+				"3 阳 己亥 water sibling qinglong",
+				"4 阴 丙戌 earth officer zhuque 世",
+				"5 阴 丙子 water sibling gouchen",
+				"6 阳 丙寅 wood offspring tengshe"
+			],
+			"shensha": [
+				"tianyi 丑,未 @2,4",
+				"tianyi_medical 亥 @3,5",
+				"wenchang 亥 @3,5",
+				"huagai 丑 @2,4",
+				"tianer 亥 @3,5",
+				"xianchi 酉 @6",
+				"sangche 卯 @1",
+				"zaisha 卯 @1",
+				"tianku 酉 @6",
+				"wangwang 酉 @6",
+				"yangren 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					6,
+					9,
+					6,
+					6,
+					9,
+					9
+				],
+				"datetime": "1991-11-17T11:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "59涣 → 55丰",
+			"palace": "li 世5 应2",
+			"calendar": "辛未 己亥 辛卯 辛卯 | 农历 1991-10-12 | 立冬",
+			"kongWang": "午未",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阴动 戊寅 wood parent baihu",
+				"2 阳动 戊辰 earth offspring xuanwu 应",
+				"3 阴动 戊午 fire sibling qinglong  | 伏 己亥 water officer",
+				"4 阴动 辛未 earth offspring zhuque  | 伏 己酉 metal wealth",
+				"5 阳动 辛巳 fire sibling gouchen 世",
+				"6 阳动 辛卯 wood parent tengshe"
+			],
+			"changedLines": [
+				"1 阳 己卯 wood parent baihu",
+				"2 阴 己丑 earth offspring xuanwu 应",
+				"3 阳 己亥 water officer qinglong",
+				"4 阳 庚午 fire sibling zhuque",
+				"5 阴 庚申 metal wealth gouchen 世",
+				"6 阴 庚戌 earth offspring tengshe"
+			],
+			"shensha": [
+				"tianyi 寅,午 @1,3",
+				"tianxi 未 @4",
+				"tianyi_medical 巳 @5",
+				"tianmu 寅 @1",
+				"huagai 未 @4",
+				"yima 巳 @5",
+				"tianzei 辰 @2",
+				"sangche 午 @3",
+				"wangwang 未 @4",
+				"baihu_sha 巳 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					724,
+					222,
+					4
+				],
+				"datetime": "1945-10-26T06:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "40解 → 16豫",
+			"palace": "zhen 世2 应5",
+			"calendar": "乙酉 丙戌 戊辰 乙卯 | 农历 1945-9-21 | 霜降",
+			"kongWang": "戌亥",
+			"guaShen": "丑@2",
+			"lines": [
+				"1 阴 戊寅 wood sibling gouchen  | 伏 庚子 water parent",
+				"2 阳动 戊辰 earth wealth tengshe 世",
+				"3 阴 戊午 fire offspring baihu",
+				"4 阳 庚午 fire offspring xuanwu",
+				"5 阴 庚申 metal officer qinglong 应",
+				"6 阴 庚戌 earth wealth zhuque"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth wealth gouchen",
+				"2 阴 乙巳 fire offspring tengshe 世",
+				"3 阴 乙卯 wood sibling baihu",
+				"4 阳 庚午 fire offspring xuanwu",
+				"5 阴 庚申 metal officer qinglong 应",
+				"6 阴 庚戌 earth wealth zhuque"
+			],
+			"shensha": [
+				"tianxi 辰 @2",
+				"wenchang 申 @5",
+				"yuede 丙",
+				"yima 寅 @1",
+				"baihu_sha 辰 @2",
+				"wangwang 辰 @2",
+				"yangren 午 @3,4"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1975-12-01T05:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "34大壮 → 32恒",
+			"palace": "kun 世4 应1",
+			"calendar": "乙卯 丁亥 辛巳 辛卯 | 农历 1975-10-29 | 小雪",
+			"kongWang": "申酉",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳动 甲子 water wealth baihu 应",
+				"2 阳 甲寅 wood officer xuanwu",
+				"3 阳 甲辰 earth sibling qinglong",
+				"4 阳 庚午 fire parent zhuque 世",
+				"5 阴 庚申 metal offspring gouchen",
+				"6 阴 庚戌 earth sibling tengshe"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling baihu 应",
+				"2 阳 辛亥 water wealth xuanwu",
+				"3 阳 辛酉 metal offspring qinglong",
+				"4 阳 庚午 fire parent zhuque 世",
+				"5 阴 庚申 metal offspring gouchen",
+				"6 阴 庚戌 earth sibling tengshe"
+			],
+			"shensha": [
+				"wenchang 子 @1",
+				"tianyi 寅,午 @2,4",
+				"tiande 月干",
+				"xianchi 子 @1",
+				"tianmu 寅 @2",
+				"tianer 申 @5",
+				"tianzei 辰 @3",
+				"sangche 午 @4",
+				"tianku 申 @5",
+				"tianyu 申 @5",
+				"yangren 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					}
+				],
+				"datetime": "1988-08-01T09:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "48井 → 57巽",
+			"palace": "zhen 世5 应2",
+			"calendar": "戊辰 己未 戊子 丁巳 | 农历 1988-6-19 | 大暑",
+			"kongWang": "午未",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阴 辛丑 earth wealth gouchen",
+				"2 阳 辛亥 water parent tengshe 应 | 伏 庚寅 wood sibling",
+				"3 阳 辛酉 metal officer baihu",
+				"4 阴 戊申 metal officer xuanwu  | 伏 庚午 fire offspring",
+				"5 阳 戊戌 earth wealth qinglong 世",
+				"6 阴动 戊子 water parent zhuque"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth wealth gouchen",
+				"2 阳 辛亥 water parent tengshe 应",
+				"3 阳 辛酉 metal officer baihu",
+				"4 阴 辛未 earth wealth xuanwu",
+				"5 阳 辛巳 fire offspring qinglong 世",
+				"6 阳 辛卯 wood sibling zhuque"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"tianyi 丑,未 @1",
+				"wenchang 申 @4",
+				"tianmu 申 @4",
+				"xianchi 子 @6",
+				"baihu_sha 丑 @1",
+				"tianku 申 @4",
+				"tianyu 申 @4",
+				"tianzei 申 @4",
+				"sangche 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					9,
+					9,
+					7,
+					9,
+					8,
+					6
+				],
+				"datetime": "1977-04-24T12:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "34大壮 → 52艮",
+			"palace": "kun 世4 应1",
+			"calendar": "丁巳 甲辰 辛亥 乙未 | 农历 1977-3-7 | 谷雨",
+			"kongWang": "寅卯",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳动 甲子 water wealth baihu 应",
+				"2 阳动 甲寅 wood officer xuanwu",
+				"3 阳 甲辰 earth sibling qinglong",
+				"4 阳动 庚午 fire parent zhuque 世",
+				"5 阴 庚申 metal offspring gouchen",
+				"6 阴动 庚戌 earth sibling tengshe"
+			],
+			"changedLines": [
+				"1 阴 丙辰 earth sibling baihu 应",
+				"2 阴 丙午 fire parent xuanwu",
+				"3 阳 丙申 metal offspring qinglong",
+				"4 阴 丙戌 earth sibling zhuque 世",
+				"5 阴 丙子 water wealth gouchen",
+				"6 阳 丙寅 wood officer tengshe"
+			],
+			"shensha": [
+				"wenchang 子 @1",
+				"tianyi 寅,午 @2,4",
+				"tianxi 戌 @6",
+				"wangwang 申 @5",
+				"yangren 申 @5",
+				"baihu_sha 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					440,
+					305,
+					36
+				],
+				"datetime": "2047-04-06T07:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "11泰 → 46升",
+			"palace": "kun 世3 应6",
+			"calendar": "丁卯 甲辰 庚子 甲申 | 农历 2047-3-12 | 清明",
+			"kongWang": "辰巳",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳动 甲子 water wealth baihu",
+				"2 阳 甲寅 wood officer xuanwu  | 伏 乙巳 fire parent",
+				"3 阳 甲辰 earth sibling qinglong 世",
+				"4 阴 癸丑 earth sibling zhuque",
+				"5 阴 癸亥 water wealth gouchen",
+				"6 阴 癸酉 metal offspring tengshe 应"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling baihu",
+				"2 阳 辛亥 water wealth xuanwu",
+				"3 阳 辛酉 metal offspring qinglong 世",
+				"4 阴 癸丑 earth sibling zhuque",
+				"5 阴 癸亥 water wealth gouchen",
+				"6 阴 癸酉 metal offspring tengshe 应"
+			],
+			"shensha": [
+				"tianyi_medical 丑 @4",
+				"tianyi 丑,未 @4",
+				"wenchang 亥 @5",
+				"yima 寅 @2",
+				"tianmu 亥 @5",
+				"xianchi 酉 @6",
+				"tianzei 亥 @5",
+				"sangche 酉 @6",
+				"tianku 酉 @6",
+				"yangren 酉 @6",
+				"zaisha 酉 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1971-11-05T17:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "21噬嗑 → 51震",
+			"palace": "xun 世5 应2",
+			"calendar": "辛亥 戊戌 甲午 癸酉 | 农历 1971-9-18 | 霜降",
+			"kongWang": "辰巳",
+			"guaShen": "戌@5",
+			"lines": [
+				"1 阳 庚子 water parent qinglong",
+				"2 阴 庚寅 wood sibling zhuque 应",
+				"3 阴 庚辰 earth wealth gouchen",
+				"4 阳 己酉 metal officer tengshe",
+				"5 阴 己未 earth wealth baihu 世",
+				"6 阳动 己巳 fire offspring xuanwu"
+			],
+			"changedLines": [
+				"1 阳 庚子 water parent qinglong",
+				"2 阴 庚寅 wood sibling zhuque 应",
+				"3 阴 庚辰 earth wealth gouchen",
+				"4 阳 庚午 fire offspring tengshe",
+				"5 阴 庚申 metal officer baihu 世",
+				"6 阴 庚戌 earth wealth xuanwu"
+			],
+			"shensha": [
+				"lushen 寅 @2",
+				"tianxi 辰 @3",
+				"tianyi_medical 未 @5",
+				"tianyi 丑,未 @5",
+				"wenchang 巳 @6",
+				"tiande 月干",
+				"huagai 未 @5",
+				"tianmu 巳 @6",
+				"baihu_sha 辰 @3",
+				"wangwang 辰 @3",
+				"zaisha 酉 @4",
+				"tianku 未 @5",
+				"tianzei 巳 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					}
+				],
+				"datetime": "2012-01-06T17:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "9小畜 → 1乾",
+			"palace": "xun 世1 应4",
+			"calendar": "辛卯 辛丑 丙寅 甲午 | 农历 2011-12-13 | 小寒",
+			"kongWang": "戌亥",
+			"guaShen": "子@1",
+			"lines": [
+				"1 阳 甲子 water parent zhuque 世",
+				"2 阳 甲寅 wood sibling gouchen",
+				"3 阳 甲辰 earth wealth tengshe  | 伏 辛酉 metal officer",
+				"4 阴动 辛未 earth wealth baihu 应",
+				"5 阳 辛巳 fire offspring xuanwu",
+				"6 阳 辛卯 wood sibling qinglong"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent zhuque 世",
+				"2 阳 甲寅 wood sibling gouchen",
+				"3 阳 甲辰 earth wealth tengshe",
+				"4 阳 壬午 fire offspring baihu 应",
+				"5 阳 壬申 metal officer xuanwu",
+				"6 阳 壬戌 earth wealth qinglong"
+			],
+			"shensha": [
+				"tianxi 未 @4",
+				"lushen 巳 @5",
+				"tianmu 寅 @2",
+				"huagai 未 @4",
+				"tianyu 寅 @2",
+				"tianzei 寅 @2",
+				"baihu_sha 未 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					6,
+					9,
+					8,
+					6,
+					8,
+					9
+				],
+				"datetime": "2038-10-18T08:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "4蒙 → 51震",
+			"palace": "li 世4 应1",
+			"calendar": "戊午 壬戌 戊辰 丁巳 | 农历 2038-9-20 | 寒露",
+			"kongWang": "戌亥",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阴动 戊寅 wood parent gouchen 应",
+				"2 阳动 戊辰 earth offspring tengshe",
+				"3 阴 戊午 fire sibling baihu",
+				"4 阴动 丙戌 earth offspring xuanwu 世 | 伏 己酉 metal wealth",
+				"5 阴 丙子 water officer qinglong",
+				"6 阳动 丙寅 wood parent zhuque"
+			],
+			"changedLines": [
+				"1 阳 庚子 water officer gouchen 应",
+				"2 阴 庚寅 wood parent tengshe",
+				"3 阴 庚辰 earth offspring baihu",
+				"4 阳 庚午 fire sibling xuanwu 世",
+				"5 阴 庚申 metal wealth qinglong",
+				"6 阴 庚戌 earth offspring zhuque"
+			],
+			"shensha": [
+				"tianxi 辰 @2",
+				"yima 寅 @1,6",
+				"huagai 戌 @4",
+				"baihu_sha 辰 @2",
+				"wangwang 辰 @2",
+				"yangren 午 @3",
+				"zaisha 子 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					524,
+					308,
+					49
+				],
+				"datetime": "1973-07-08T15:30:00Z",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "51震 → 17随",
+			"palace": "zhen 世6 应3",
+			"calendar": "癸丑 己未 乙巳 壬午 | 农历 1973-6-9 | 小暑",
+			"kongWang": "寅卯",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阳 庚子 water parent qinglong",
+				"2 阴 庚寅 wood sibling zhuque",
+				"3 阴 庚辰 earth wealth gouchen 应",
+				"4 阳 庚午 fire offspring tengshe",
+				"5 阴动 庚申 metal officer baihu",
+				"6 阴 庚戌 earth wealth xuanwu 世"
+			],
+			"changedLines": [
+				"1 阳 庚子 water parent qinglong",
+				"2 阴 庚寅 wood sibling zhuque",
+				"3 阴 庚辰 earth wealth gouchen 应",
+				"4 阳 丁亥 water parent tengshe",
+				"5 阳 丁酉 metal officer baihu",
+				"6 阴 丁未 earth wealth xuanwu 世"
+			],
+			"shensha": [
+				"tianyi 子,申 @1,5",
+				"wenchang 午 @4",
+				"xianchi 子 @1",
+				"tianer 寅 @2",
+				"tianmu 申 @5",
+				"sangche 子 @1",
+				"yangren 寅 @2",
+				"wangwang 午 @4",
+				"tianku 申 @5",
+				"tianyu 申 @5",
+				"tianzei 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "2032-07-04T11:00:00Z",
+				"timeZone": "Asia/Taipei"
+			},
+			"hexagram": "64未济 → 4蒙",
+			"palace": "li 世3 应6",
+			"calendar": "壬子 丙午 辛亥 戊戌 | 农历 2032-5-27 | 夏至",
+			"kongWang": "寅卯",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴 戊寅 wood parent baihu",
+				"2 阳 戊辰 earth offspring xuanwu",
+				"3 阴 戊午 fire sibling qinglong 世 | 伏 己亥 water officer",
+				"4 阳动 己酉 metal wealth zhuque",
+				"5 阴 己未 earth offspring gouchen",
+				"6 阳 己巳 fire sibling tengshe 应"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood parent baihu",
+				"2 阳 戊辰 earth offspring xuanwu",
+				"3 阴 戊午 fire sibling qinglong 世",
+				"4 阴 丙戌 earth offspring zhuque",
+				"5 阴 丙子 water officer gouchen",
+				"6 阳 丙寅 wood parent tengshe 应"
+			],
+			"shensha": [
+				"tianyi 寅,午 @1,3",
+				"lushen 酉 @4",
+				"tianyi_medical 巳 @6",
+				"yuede 丙",
+				"tianer 寅 @1",
+				"huagai 辰 @2",
+				"yima 巳 @6",
+				"zaisha 午 @3",
+				"tianzei 酉 @4",
+				"tianku 未 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": true
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					}
+				],
+				"datetime": "1969-05-24T16:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "36明夷 → 51震",
+			"palace": "kan 世4 应1",
+			"calendar": "己酉 己巳 己亥 壬申 | 农历 1969-4-9 | 小满",
+			"kongWang": "辰巳",
+			"guaShen": "酉@4",
+			"lines": [
+				"1 阳 己卯 wood offspring tengshe 应",
+				"2 阴 己丑 earth officer baihu",
+				"3 阳动 己亥 water sibling xuanwu  | 伏 戊午 fire wealth",
+				"4 阴动 癸丑 earth officer qinglong 世",
+				"5 阴 癸亥 water sibling zhuque",
+				"6 阴 癸酉 metal parent gouchen"
+			],
+			"changedLines": [
+				"1 阳 庚子 water sibling tengshe 应",
+				"2 阴 庚寅 wood offspring baihu",
+				"3 阴 庚辰 earth officer xuanwu",
+				"4 阳 庚午 fire wealth qinglong 世",
+				"5 阴 庚申 metal parent zhuque",
+				"6 阴 庚戌 earth officer gouchen"
+			],
+			"shensha": [
+				"tianxi 丑 @2,4",
+				"wenchang 酉 @6",
+				"huagai 丑 @2,4",
+				"zaisha 卯 @1",
+				"baihu_sha 亥 @3,5",
+				"wangwang 亥 @3,5"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					9,
+					7,
+					6,
+					8,
+					8,
+					7
+				],
+				"datetime": "2038-06-01T20:30:00Z",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "41损 → 18蛊",
+			"palace": "gen 世3 应6",
+			"calendar": "戊午 丁巳 庚戌 戊寅 | 农历 2038-4-30 | 小满",
+			"kongWang": "寅卯",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳动 丁巳 fire parent baihu",
+				"2 阳 丁卯 wood officer xuanwu",
+				"3 阴动 丁丑 earth sibling qinglong 世 | 伏 丙申 metal offspring",
+				"4 阴 丙戌 earth sibling zhuque",
+				"5 阴 丙子 water wealth gouchen",
+				"6 阳 丙寅 wood officer tengshe 应"
+			],
+			"changedLines": [
+				"1 阴 辛丑 earth sibling baihu",
+				"2 阳 辛亥 water wealth xuanwu",
+				"3 阳 辛酉 metal offspring qinglong 世",
+				"4 阴 丙戌 earth sibling zhuque",
+				"5 阴 丙子 water wealth gouchen",
+				"6 阳 丙寅 wood officer tengshe 应"
+			],
+			"shensha": [
+				"tianxi 丑 @3",
+				"tianyi 丑,未 @3",
+				"yuede 庚",
+				"huagai 戌 @4",
+				"tianer 寅 @6",
+				"tianku 戌 @4",
+				"tianzei 戌 @4",
+				"sangche 子 @5",
+				"zaisha 子 @5",
+				"tianyu 寅 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					538,
+					793,
+					4
+				],
+				"datetime": "2030-09-20T16:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "43夬 → 58兑",
+			"palace": "kun 世5 应2",
+			"calendar": "庚戌 乙酉 戊午 庚申 | 农历 2030-8-23 | 白露",
+			"kongWang": "子丑",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳 甲子 water wealth gouchen",
+				"2 阳 甲寅 wood officer tengshe 应 | 伏 乙巳 fire parent",
+				"3 阳动 甲辰 earth sibling baihu",
+				"4 阳 丁亥 water wealth xuanwu",
+				"5 阳 丁酉 metal offspring qinglong 世",
+				"6 阴 丁未 earth sibling zhuque"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire parent gouchen",
+				"2 阳 丁卯 wood officer tengshe 应",
+				"3 阴 丁丑 earth sibling baihu",
+				"4 阳 丁亥 water wealth xuanwu",
+				"5 阳 丁酉 metal offspring qinglong 世",
+				"6 阴 丁未 earth sibling zhuque"
+			],
+			"shensha": [
+				"tianxi 辰 @3",
+				"tianyi 丑,未 @6",
+				"yuede 庚",
+				"tianer 亥 @4",
+				"wangwang 子 @1",
+				"zaisha 子 @1",
+				"tianyu 寅 @2"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1953-02-26T07:30:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "42益 → 61中孚",
+			"palace": "xun 世3 应6",
+			"calendar": "癸巳 甲寅 戊申 丙辰 | 农历 1953-1-13 | 雨水",
+			"kongWang": "寅卯",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阳 庚子 water parent gouchen",
+				"2 阴动 庚寅 wood sibling tengshe",
+				"3 阴 庚辰 earth wealth baihu 世 | 伏 辛酉 metal officer",
+				"4 阴 辛未 earth wealth xuanwu",
+				"5 阳 辛巳 fire offspring qinglong",
+				"6 阳 辛卯 wood sibling zhuque 应"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire offspring gouchen",
+				"2 阳 丁卯 wood sibling tengshe",
+				"3 阴 丁丑 earth wealth baihu 世",
+				"4 阴 辛未 earth wealth xuanwu",
+				"5 阳 辛巳 fire offspring qinglong",
+				"6 阳 辛卯 wood sibling zhuque 应"
+			],
+			"shensha": [
+				"tianyi 丑,未 @4",
+				"lushen 巳 @5",
+				"tianyi_medical 卯 @6",
+				"tiande 月干",
+				"yima 寅 @2",
+				"tianer 巳 @5",
+				"xianchi 卯 @6",
+				"wangwang 寅 @2",
+				"tianku 未 @4",
+				"zaisha 卯 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					}
+				],
+				"datetime": "1998-05-22T22:30:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "10履 → 14大有",
+			"palace": "gen 世5 应2",
+			"calendar": "戊寅 丁巳 庚午 己卯 | 农历 1998-4-28 | 小满",
+			"kongWang": "戌亥",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳 丁巳 fire parent baihu",
+				"2 阳 丁卯 wood officer xuanwu 应",
+				"3 阴动 丁丑 earth sibling qinglong",
+				"4 阳 壬午 fire parent zhuque",
+				"5 阳动 壬申 metal offspring gouchen 世 | 伏 丙子 water wealth",
+				"6 阳 壬戌 earth sibling tengshe"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth baihu",
+				"2 阳 甲寅 wood officer xuanwu 应",
+				"3 阳 甲辰 earth sibling qinglong",
+				"4 阳 己酉 metal offspring zhuque",
+				"5 阴 己未 earth sibling gouchen 世",
+				"6 阳 己巳 fire parent tengshe"
+			],
+			"shensha": [
+				"tianxi 丑 @3",
+				"tianyi 丑,未 @3",
+				"lushen 申 @5",
+				"yuede 庚",
+				"xianchi 午 @4",
+				"tianmu 申 @5",
+				"yima 申 @5",
+				"huagai 戌 @6",
+				"tianku 戌 @6",
+				"tianzei 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "coins",
+				"throws": [
+					6,
+					6,
+					8,
+					7,
+					8,
+					6
+				],
+				"datetime": "1939-11-28T13:00:00Z",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "16豫 → 38睽",
+			"palace": "zhen 世1 应4",
+			"calendar": "己卯 乙亥 己巳 乙亥 | 农历 1939-10-18 | 小雪",
+			"kongWang": "戌亥",
+			"guaShen": "午@1",
+			"lines": [
+				"1 阴动 乙未 earth wealth tengshe 世 | 伏 庚子 water parent",
+				"2 阴动 乙巳 fire offspring baihu",
+				"3 阴 乙卯 wood sibling xuanwu",
+				"4 阳 庚午 fire offspring qinglong 应",
+				"5 阴 庚申 metal officer zhuque",
+				"6 阴动 庚戌 earth wealth gouchen"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire offspring tengshe 世",
+				"2 阳 丁卯 wood sibling baihu",
+				"3 阴 丁丑 earth wealth xuanwu",
+				"4 阳 己酉 metal officer qinglong 应",
+				"5 阴 己未 earth wealth zhuque",
+				"6 阳 己巳 fire offspring gouchen"
+			],
+			"shensha": [
+				"tianxi 未 @1",
+				"tianyi_medical 巳 @2",
+				"lushen 午 @4",
+				"tianyi 子,申 @5",
+				"huagai 未 @1",
+				"tianer 申 @5",
+				"wangwang 未 @1",
+				"baihu_sha 巳 @2",
+				"yangren 巳 @2",
+				"sangche 午 @4",
+				"tianku 申 @5",
+				"tianyu 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "numbers",
+				"numbers": [
+					794,
+					569,
+					40
+				],
+				"datetime": "1997-04-19T05:30:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "43夬 → 34大壮",
+			"palace": "kun 世5 应2",
+			"calendar": "丁丑 甲辰 辛卯 辛卯 | 农历 1997-3-13 | 清明",
+			"kongWang": "午未",
+			"guaShen": "辰@5",
+			"lines": [
+				"1 阳 甲子 water wealth baihu",
+				"2 阳 甲寅 wood officer xuanwu 应 | 伏 乙巳 fire parent",
+				"3 阳 甲辰 earth sibling qinglong",
+				"4 阳 丁亥 water wealth zhuque",
+				"5 阳动 丁酉 metal offspring gouchen 世",
+				"6 阴 丁未 earth sibling tengshe"
+			],
+			"changedLines": [
+				"1 阳 甲子 water wealth baihu",
+				"2 阳 甲寅 wood officer xuanwu 应",
+				"3 阳 甲辰 earth sibling qinglong",
+				"4 阳 庚午 fire parent zhuque",
+				"5 阴 庚申 metal offspring gouchen 世",
+				"6 阴 庚戌 earth sibling tengshe"
+			],
+			"shensha": [
+				"wenchang 子 @1",
+				"tianyi 寅,午 @2",
+				"lushen 酉 @5",
+				"tianmu 亥 @4",
+				"xianchi 酉 @5",
+				"tianzei 亥 @4",
+				"sangche 酉 @5",
+				"tianku 酉 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "1940-06-03T15:00:00Z",
+				"timeZone": "Europe/London"
+			},
+			"hexagram": "57巽 → 59涣",
+			"palace": "xun 世6 应3",
+			"calendar": "庚辰 辛巳 丁丑 戊申 | 农历 1940-4-28 | 小满",
+			"kongWang": "申酉",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阴 辛丑 earth wealth zhuque",
+				"2 阳 辛亥 water parent gouchen",
+				"3 阳动 辛酉 metal officer tengshe 应",
+				"4 阴 辛未 earth wealth baihu",
+				"5 阳 辛巳 fire offspring xuanwu",
+				"6 阳 辛卯 wood sibling qinglong 世"
+			],
+			"changedLines": [
+				"1 阴 戊寅 wood sibling zhuque",
+				"2 阳 戊辰 earth wealth gouchen",
+				"3 阴 戊午 fire offspring tengshe 应",
+				"4 阴 辛未 earth wealth baihu",
+				"5 阳 辛巳 fire offspring xuanwu",
+				"6 阳 辛卯 wood sibling qinglong 世"
+			],
+			"shensha": [
+				"tianxi 丑 @1",
+				"tianyi 酉,亥 @2,3",
+				"wenchang 酉 @3",
+				"tianyi_medical 未 @4",
+				"yuede 庚",
+				"yima 亥 @2",
+				"baihu_sha 亥 @2",
+				"wangwang 亥 @2",
+				"yangren 巳 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "manual",
+				"manualYao": [
+					{
+						"value": 0,
+						"isMoving": true
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 1,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					},
+					{
+						"value": 0,
+						"isMoving": false
+					}
+				],
+				"datetime": "2001-01-07T06:00:00Z",
+				"timeZone": "UTC"
+			},
+			"hexagram": "32恒 → 34大壮",
+			"palace": "zhen 世3 应6",
+			"calendar": "庚辰 己丑 庚午 己卯 | 农历 2000-12-13 | 小寒",
+			"kongWang": "戌亥",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阴动 辛丑 earth wealth baihu",
+				"2 阳 辛亥 water parent xuanwu  | 伏 庚寅 wood sibling",
+				"3 阳 辛酉 metal officer qinglong 世",
+				"4 阳 庚午 fire offspring zhuque",
+				"5 阴 庚申 metal officer gouchen",
+				"6 阴 庚戌 earth wealth tengshe 应"
+			],
+			"changedLines": [
+				"1 阳 甲子 water parent baihu",
+				"2 阳 甲寅 wood sibling xuanwu",
+				"3 阳 甲辰 earth wealth qinglong 世",
+				"4 阳 庚午 fire offspring zhuque",
+				"5 阴 庚申 metal officer gouchen",
+				"6 阴 庚戌 earth wealth tengshe 应"
+			],
+			"shensha": [
+				"tianyi 丑,未 @1",
+				"tianyi_medical 亥 @2",
+				"wenchang 亥 @2",
+				"lushen 申 @5",
+				"yuede 庚",
+				"xianchi 午 @4",
+				"tianer 申 @5",
+				"yima 申 @5",
+				"wangwang 丑 @1",
+				"yangren 酉 @3",
+				"sangche 午 @4",
+				"zaisha 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 1,
+				"movingPositions": [],
+				"datetime": "2024-02-04T10:00:00+08:00",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "1乾",
+			"palace": "qian 世6 应3",
+			"calendar": "癸卯 乙丑 戊戌 丁巳 | 农历 2023-12-25 | 大寒",
+			"kongWang": "辰巳",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阳 甲子 water offspring gouchen",
+				"2 阳 甲寅 wood wealth tengshe",
+				"3 阳 甲辰 earth parent baihu 应",
+				"4 阳 壬午 fire officer xuanwu",
+				"5 阳 壬申 metal sibling qinglong",
+				"6 阳 壬戌 earth parent zhuque 世"
+			],
+			"changedLines": null,
+			"shensha": [
+				"wenchang 申 @5",
+				"tianmu 寅 @2",
+				"xianchi 午 @4",
+				"tianer 申 @5",
+				"yima 申 @5",
+				"tianyu 寅 @2",
+				"tianzei 寅 @2",
+				"sangche 午 @4",
+				"yangren 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 1,
+				"movingPositions": [],
+				"datetime": "2024-02-04T18:00:00+08:00",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "1乾",
+			"palace": "qian 世6 应3",
+			"calendar": "甲辰 丙寅 戊戌 辛酉 | 农历 2023-12-25 | 立春",
+			"kongWang": "辰巳",
+			"guaShen": "巳@6",
+			"lines": [
+				"1 阳 甲子 water offspring gouchen",
+				"2 阳 甲寅 wood wealth tengshe",
+				"3 阳 甲辰 earth parent baihu 应",
+				"4 阳 壬午 fire officer xuanwu",
+				"5 阳 壬申 metal sibling qinglong",
+				"6 阳 壬戌 earth parent zhuque 世"
+			],
+			"changedLines": null,
+			"shensha": [
+				"wenchang 申 @5",
+				"tianxi 戌 @6",
+				"tiande 月干",
+				"yuede 丙",
+				"huagai 辰 @3",
+				"yima 申 @5",
+				"wangwang 寅 @2",
+				"yangren 午 @4",
+				"zaisha 午 @4",
+				"baihu_sha 申 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 29,
+				"movingPositions": [
+					2
+				],
+				"datetime": "2024-03-05T08:00:00+08:00",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "29坎 → 8比",
+			"palace": "kan 世6 应3",
+			"calendar": "甲辰 丙寅 戊辰 丙辰 | 农历 2024-1-25 | 雨水",
+			"kongWang": "戌亥",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阴 戊寅 wood offspring gouchen",
+				"2 阳动 戊辰 earth officer tengshe",
+				"3 阴 戊午 fire wealth baihu 应",
+				"4 阴 戊申 metal parent xuanwu",
+				"5 阳 戊戌 earth officer qinglong",
+				"6 阴 戊子 water sibling zhuque 世"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth officer gouchen",
+				"2 阴 乙巳 fire wealth tengshe",
+				"3 阴 乙卯 wood offspring baihu 应",
+				"4 阴 戊申 metal parent xuanwu",
+				"5 阳 戊戌 earth officer qinglong",
+				"6 阴 戊子 water sibling zhuque 世"
+			],
+			"shensha": [
+				"wenchang 申 @4",
+				"tianxi 戌 @5",
+				"tiande 月干",
+				"yuede 丙",
+				"yima 寅 @1",
+				"huagai 辰 @2",
+				"wangwang 寅 @1",
+				"yangren 午 @3",
+				"zaisha 午 @3",
+				"baihu_sha 申 @4"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 29,
+				"movingPositions": [
+					2
+				],
+				"datetime": "2024-03-05T11:00:00+08:00",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "29坎 → 8比",
+			"palace": "kan 世6 应3",
+			"calendar": "甲辰 丁卯 戊辰 戊午 | 农历 2024-1-25 | 惊蛰",
+			"kongWang": "戌亥",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阴 戊寅 wood offspring gouchen",
+				"2 阳动 戊辰 earth officer tengshe",
+				"3 阴 戊午 fire wealth baihu 应",
+				"4 阴 戊申 metal parent xuanwu",
+				"5 阳 戊戌 earth officer qinglong",
+				"6 阴 戊子 water sibling zhuque 世"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth officer gouchen",
+				"2 阴 乙巳 fire wealth tengshe",
+				"3 阴 乙卯 wood offspring baihu 应",
+				"4 阴 戊申 metal parent xuanwu",
+				"5 阳 戊戌 earth officer qinglong",
+				"6 阴 戊子 water sibling zhuque 世"
+			],
+			"shensha": [
+				"wenchang 申 @4",
+				"tianxi 戌 @5",
+				"yuede 甲",
+				"yima 寅 @1",
+				"huagai 辰 @2",
+				"xianchi 子 @6",
+				"yangren 午 @3",
+				"zaisha 午 @3",
+				"tianku 申 @4",
+				"tianyu 申 @4",
+				"tianzei 子 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "2025-01-15T23:30:00+08:00",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "12否 → 45萃",
+			"palace": "qian 世3 应6",
+			"calendar": "甲辰 丁丑 甲申 丙子 | 农历 2024-12-16 | 小寒",
+			"kongWang": "午未",
+			"guaShen": "申@3",
+			"lines": [
+				"1 阴 乙未 earth parent qinglong  | 伏 甲子 water offspring",
+				"2 阴 乙巳 fire officer zhuque",
+				"3 阴 乙卯 wood wealth gouchen 世",
+				"4 阳 壬午 fire officer tengshe",
+				"5 阳 壬申 metal sibling baihu",
+				"6 阳动 壬戌 earth parent xuanwu 应"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth parent qinglong",
+				"2 阴 乙巳 fire officer zhuque",
+				"3 阴 乙卯 wood wealth gouchen 世",
+				"4 阳 丁亥 water offspring tengshe",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu 应"
+			],
+			"shensha": [
+				"tianxi 未 @1",
+				"tianyi 丑,未 @1",
+				"wenchang 巳 @2",
+				"xianchi 午 @4",
+				"tianer 申 @5",
+				"baihu_sha 未 @1",
+				"yangren 卯 @3",
+				"sangche 午 @4",
+				"zaisha 午 @4",
+				"tianku 戌 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "2025-01-16T00:30:00+08:00",
+				"timeZone": "Asia/Shanghai"
+			},
+			"hexagram": "58兑 → 17随",
+			"palace": "dui 世6 应3",
+			"calendar": "甲辰 丁丑 乙酉 丙子 | 农历 2024-12-17 | 小寒",
+			"kongWang": "午未",
+			"guaShen": "亥@6",
+			"lines": [
+				"1 阳 丁巳 fire officer qinglong",
+				"2 阳动 丁卯 wood wealth zhuque",
+				"3 阴 丁丑 earth parent gouchen 应",
+				"4 阳 丁亥 water offspring tengshe",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu 世"
+			],
+			"changedLines": [
+				"1 阳 庚子 water offspring qinglong",
+				"2 阴 庚寅 wood wealth zhuque",
+				"3 阴 庚辰 earth parent gouchen 应",
+				"4 阳 丁亥 water offspring tengshe",
+				"5 阳 丁酉 metal sibling baihu",
+				"6 阴 丁未 earth parent xuanwu 世"
+			],
+			"shensha": [
+				"lushen 卯 @2",
+				"tianyi_medical 亥 @4",
+				"tianxi 未 @6",
+				"yima 亥 @4",
+				"wangwang 丑 @3",
+				"baihu_sha 未 @6"
+			]
+		},
+		{
+			"input": {
+				"method": "time",
+				"datetime": "2024-07-04T23:30:00-04:00",
+				"timeZone": "America/New_York"
+			},
+			"hexagram": "38睽 → 54归妹",
+			"palace": "gen 世4 应1",
+			"calendar": "甲辰 庚午 己巳 丙子 | 农历 2024-5-29 | 夏至",
+			"kongWang": "戌亥",
+			"guaShen": "卯@4",
+			"lines": [
+				"1 阳 丁巳 fire parent tengshe 应",
+				"2 阳 丁卯 wood officer baihu",
+				"3 阴 丁丑 earth sibling xuanwu",
+				"4 阳 己酉 metal offspring qinglong 世",
+				"5 阴 己未 earth sibling zhuque  | 伏 丙子 water wealth",
+				"6 阳动 己巳 fire parent gouchen"
+			],
+			"changedLines": [
+				"1 阳 丁巳 fire parent tengshe 应",
+				"2 阳 丁卯 wood officer baihu",
+				"3 阴 丁丑 earth sibling xuanwu",
+				"4 阳 庚午 fire parent qinglong 世",
+				"5 阴 庚申 metal offspring zhuque",
+				"6 阴 庚戌 earth sibling gouchen"
+			],
+			"shensha": [
+				"tianyi_medical 巳 @1,6",
+				"tianxi 丑 @3",
+				"wenchang 酉 @4",
+				"xianchi 卯 @2",
+				"yangren 巳 @1,6",
+				"wangwang 卯 @2",
+				"tianzei 酉 @4",
+				"tianku 未 @5"
+			]
+		},
+		{
+			"input": {
+				"method": "hexagram",
+				"hexagramId": 63,
+				"movingPositions": [
+					1,
+					3,
+					5
+				],
+				"datetime": "2023-04-10T12:00:00+08:00",
+				"timeZone": "+08:00"
+			},
+			"hexagram": "63既济 → 2坤",
+			"palace": "kan 世3 应6",
+			"calendar": "癸卯 丙辰 戊戌 戊午 | 农历 2023-闰2-20 | 清明",
+			"kongWang": "辰巳",
+			"guaShen": "寅@3",
+			"lines": [
+				"1 阳动 己卯 wood offspring gouchen",
+				"2 阴 己丑 earth officer tengshe",
+				"3 阳动 己亥 water sibling baihu 世 | 伏 戊午 fire wealth",
+				"4 阴 戊申 metal parent xuanwu",
+				"5 阳动 戊戌 earth officer qinglong",
+				"6 阴 戊子 water sibling zhuque 应"
+			],
+			"changedLines": [
+				"1 阴 乙未 earth officer gouchen",
+				"2 阴 乙巳 fire wealth tengshe",
+				"3 阴 乙卯 wood offspring baihu 世",
+				"4 阴 癸丑 earth officer xuanwu",
+				"5 阴 癸亥 water sibling qinglong",
+				"6 阴 癸酉 metal parent zhuque 应"
+			],
+			"shensha": [
+				"tianyi_medical 丑 @2",
+				"tianyi 丑,未 @2",
+				"wenchang 申 @4",
+				"tianxi 戌 @5",
+				"tianmu 亥 @3",
+				"yima 申 @4",
+				"tianzei 亥 @3",
+				"wangwang 申 @4",
+				"baihu_sha 戌 @5"
+			]
+		}
+	]
+}

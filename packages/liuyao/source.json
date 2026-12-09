@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "package": "@iching/liuyao",
+  "version": "0.0.0",
+  "source": {
+    "repository": "fortune-algo",
+    "commit": "884a856164a4002c7a445b1b26783b638f9fdf27",
+    "path": "open/liuyao",
+    "dirty": false
+  },
+  "tree": {
+    "algorithm": "sha256",
+    "digest": "5391ef949d5f278a0af0c949069c5bcb282fb5c0e0501169de3012cdb0a8e832"
+  }
+}
