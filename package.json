@@ -1,7 +1,7 @@
 {
   "name": "liuyao-monorepo",
   "private": true,
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "type": "module",
   "workspaces": [
     "packages/*"
@@ -18,7 +18,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@jitl/quickjs-wasmfile-release-sync": "0.32.0",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "quickjs-emscripten-core": "0.32.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
