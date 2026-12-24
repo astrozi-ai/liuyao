@@ -52,10 +52,10 @@ describe("Given the liuyao rule provenance list", () => {
 		expect(missing).toEqual([]);
 	});
 
-	it("Then nothing is sourced yet: every rule is unresolved except the contested 天德", () => {
+	it("Then nothing is sourced yet: every rule stays unresolved until its quotes are pinned", () => {
 		const statuses = LIUYAO_RULE_PROVENANCE.filter((rule) => rule.status !== "unresolved").map(
 			(rule) => `${rule.id}:${rule.status}`,
 		);
-		expect(statuses).toEqual(["shensha-tiande:contested"]);
+		expect(statuses).toEqual([]);
 	});
 });

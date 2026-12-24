@@ -5,6 +5,7 @@
  * author_guidance: AstroZi, 2026-12-05「389统一干净迁移算法层」）。上游代码没有书证，迁入时每条规则
  * 都是 `unresolved`，不当作已裁定的默认；精修时逐条补书章节或 `author_guidance`，补上一条改一条的 `status`。
  * AstroZi 只是实现血缘，不是原书出处。
+ * 八卦、六十四卦结构表与经传已迁至 `@iching/core/yijing`，其出处见 `YIJING_TABLE_PROVENANCE`。
  */
 
 export type LiuyaoRuleStatus = "sourced" | "unresolved" | "contested";
@@ -48,9 +49,9 @@ const CASTING: readonly LiuyaoRuleProvenance[] = [
 	),
 	rule(
 		"time-casting",
-		"时间起卦：年+月+日除 8 取上卦，再加时除 8 取下卦，再加分除 6 取动爻；年月日时分都是起卦人钟面的公历数字。",
+		"时间起卦：年支数、农历月数、日数之和除 8 取上卦，再加时支数除 8 取下卦，年月日时总数除 6 取动爻（余 0 作 8、作 6）；子为一、亥为十二，都按起卦人钟面。",
 		["divineByTime"],
-		"梅花易数时间起卦通常用年支数、农历月日与时支数，上游用公历数字和分钟，口径待核。",
+		"《梅花易數》卷一·年月日時起例（维基文库 oldid 13881655）「年月日為上卦。年月日加時總數為下卦。又以年月日時總數取爻」，原句待钉进 docs/sources；观梅占、牡丹占两例在测试里。书里没写的三样是本包约定：年支取农历年（正月初一换，不按立春）、闰月用所闰的月数、23 点仍算当天子时。上游用公历数字和分钟，2026-12-23 按 author_guidance: AstroZi 改为书法。",
 	),
 	rule("manual-and-named", "手动起卦与指定卦：爻象与动爻由调用方直接给，不涉规则。", [
 		"divineByManualYao",
@@ -61,17 +62,6 @@ const CASTING: readonly LiuyaoRuleProvenance[] = [
 ];
 
 const TABLES: readonly LiuyaoRuleProvenance[] = [
-	rule("trigrams", "八卦的爻象、五行与先天卦数（乾一兑二离三震四巽五坎六艮七坤八）。", [
-		"TRIGRAMS",
-		"TRIGRAM_SEQUENCE",
-		"TRIGRAM_ID_BY_NAME",
-	]),
-	rule("hexagrams", "六十四卦卦序（通行本卦序）、卦名与上下卦。", [
-		"HEXAGRAMS",
-		"HEXAGRAM_BY_NUMBER",
-		"HEXAGRAM_BY_NAME",
-		"HEXAGRAM_BY_TRIGRAM",
-	]),
 	rule("najia", "京房纳甲：八卦内外卦所纳天干与地支，地支配五行。", [
 		"NAJIA_CONFIG",
 		"BRANCH_ELEMENT",
@@ -118,12 +108,6 @@ const TABLES: readonly LiuyaoRuleProvenance[] = [
 		["RELATION_MEANINGS", "SIX_SPIRIT_NATURE", "SIX_SPIRIT_MEANINGS", "SIX_SPIRIT_EXPLANATIONS"],
 		"描述性文字，没有标出处。",
 	),
-	rule(
-		"hexagram-texts",
-		"六十四卦卦辞、爻辞、彖传、象传、文言传，另附读音与现代释义。",
-		["HEXAGRAM_TEXTS", "HEXAGRAM_TEXTS_PART2", "ALL_HEXAGRAM_TEXTS", "HEXAGRAM_CATALOG"],
-		"经传原文属《周易》；上游注明取自易学网（eee-learning.com），读音与现代释义（pronunciation、meaning）是否可随 Apache-2.0 公开发布待核，见 #591。",
-	),
 ];
 
 const ARRANGEMENT: readonly LiuyaoRuleProvenance[] = [
@@ -154,7 +138,7 @@ const SHENSHA_KEYS = [
 	["lushen", "禄神，以日干查"],
 	["tianxi", "天喜，以月建查"],
 	["tianyi_medical", "天医，以月建查"],
-	["tiande", "天德：以年干查五虎遁的寅月天干，月干相同即标在月干上"],
+	["tiande", "天德，以月建查：目标是天干看年、月、日干，是地支看年、月、日支"],
 	["yuede", "月德，以月建查天干"],
 	["wenchang", "文昌，以日干查"],
 	["yima", "驿马，以日支三合查"],
@@ -181,8 +165,7 @@ const SHENSHA: readonly LiuyaoRuleProvenance[] = SHENSHA_KEYS.map(([key, text]) 
 				"shensha-tiande",
 				text,
 				["shensha:tiande"],
-				"上游的表实为五虎遁（甲己之年丙作首），只在寅月命中；通行天德以月建查（正丁、二申……），口径有疑。",
-				"contested",
+				"《卜筮全書》卷十四·天德（《古今圖書集成》本，维基文库 oldid 1898251）「正丁二申宮。三壬四辛同。五亥六甲上。七癸八寅逢。九丙十歸乙。子己丑庚中」，原句待钉进 docs/sources。「子己」明刻作「巳」形，《易隱》卷九月表作「巳」，同歌用申、亥、寅代坤、乾、艮，故读「巳」；与 @iching/bazi 天德表相同。看哪几处干支书里没写，沿用月德的年、月、日三处。上游的表实为五虎遁，2026-12-23 按 author_guidance: AstroZi 改正。",
 			)
 		: rule(`shensha-${key}`, text, [`shensha:${key}`], SHENSHA_NOTE),
 );

@@ -9,6 +9,13 @@ import {
 	divineByYarrow,
 } from "../divination.ts";
 import type { ManualYaoInput } from "../types.ts";
+import {
+	AFTER_LICHUN_BEFORE_NEW_YEAR,
+	LATE_ZI_IN_BEIJING_OFFSET,
+	LEAP_SECOND_MONTH,
+	MEIHUA_TIME_EXAMPLES,
+	SAME_SHEN_HOUR,
+} from "./fixtures/synthetic/moments.ts";
 
 /** 测试按宿主时区写本地钟面（`new Date(年, 月, 日, …)`），起卦人时区就取宿主时区，钟面不变。 */
 const HOST_ZONE = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -105,15 +112,21 @@ describe("Feature: Time and number divination", () => {
 
 		expect(result.method).toBe("time");
 		expect(result.upper.id).toBe("qian");
-		expect(result.lower.id).toBe("li");
-		expect(result.original.number).toBe(13);
-		expect(result.changed?.number).toBe(30);
-		expect(result.movingLines.map((line) => line.position)).toEqual([5]);
-		expect(result.metadata?.seeds).toEqual({ year: 2025, month: 1, day: 15, hour: 10, minute: 30 });
+		expect(result.lower.id).toBe("gen");
+		expect(result.original.number).toBe(33);
+		expect(result.changed?.number).toBe(12);
+		expect(result.movingLines.map((line) => line.position)).toEqual([3]);
+		// 农历甲辰年十二月十六巳时。
+		expect(result.metadata?.seeds).toEqual({
+			yearBranch: 5,
+			lunarMonth: 12,
+			lunarDay: 16,
+			hourBranch: 6,
+		});
 	});
 
 	it("Given date sums divisible by 8 and 6 When divining by time Then modulo wraps to kun (8) and top line (6)", () => {
-		const datetime = new Date(2024, 7, 8, 0, 0, 0);
+		const datetime = new Date(2024, 7, 7, 14, 0, 0); // 甲辰年七月初四未时：5+7+4=16，加 8 得 24
 		const result = divineByTime({ datetime, timeZone: HOST_ZONE });
 
 		expect(result.upper.id).toBe("kun");
@@ -121,6 +134,39 @@ describe("Feature: Time and number divination", () => {
 		expect(result.original.number).toBe(2);
 		expect(result.movingLines.map((line) => line.position)).toEqual([6]);
 		expect(result.changed?.number).toBe(23);
+	});
+
+	it.each(MEIHUA_TIME_EXAMPLES)(
+		"Given the 《梅花易數》 example $name When divining by time Then the hexagram, moving line and changed hexagram match the book",
+		({ datetime, original, moving, changed }) => {
+			const result = divineByTime({ datetime, timeZone: "+08:00" });
+
+			expect(result.original.number).toBe(original);
+			expect(result.movingLines.map((line) => line.position)).toEqual([moving]);
+			expect(result.changed?.number).toBe(changed);
+		},
+	);
+
+	it("Given two moments in one double-hour When divining by time Then minutes do not change the hexagram", () => {
+		const [early, late] = SAME_SHEN_HOUR.map((datetime) =>
+			divineByTime({ datetime, timeZone: "+08:00" }),
+		);
+
+		expect(late?.metadata?.seeds).toEqual(early?.metadata?.seeds);
+		expect(late?.lines).toEqual(early?.lines);
+	});
+
+	it("Given 立春 before the lunar new year, a leap month and 23:00 When divining by time Then the year branch follows the lunar year, the leap month counts as its own number and the day does not advance", () => {
+		const seedsAt = (datetime: string) =>
+			divineByTime({ datetime, timeZone: "+08:00" }).metadata?.seeds;
+
+		expect(seedsAt(AFTER_LICHUN_BEFORE_NEW_YEAR)).toMatchObject({ yearBranch: 4, lunarMonth: 12 });
+		expect(seedsAt(LEAP_SECOND_MONTH)).toMatchObject({
+			yearBranch: 4,
+			lunarMonth: 2,
+			lunarDay: 20,
+		});
+		expect(seedsAt(LATE_ZI_IN_BEIJING_OFFSET)).toMatchObject({ lunarDay: 16, hourBranch: 1 });
 	});
 
 	it("Given an invalid datetime string When divining by time Then throws invalid datetime error", () => {
@@ -211,7 +257,7 @@ describe("Feature: Manual yao, hexagram lookup, and unified divine entry", () =>
 
 		expect(hexRes.original.name).toBe("既济");
 		expect(hexRes.changed?.name).toBe("屯");
-		expect(timeRes.original.number).toBe(13);
+		expect(timeRes.original.number).toBe(33);
 		expect(() => divine({ method: "coins" })).toThrow('Coin method requires "throws".');
 		expect(() => divine({ method: "time", datetime: new Date(2025, 0, 15, 10, 30, 0) })).toThrow(
 			'Time method requires "datetime" and "timeZone".',

@@ -166,6 +166,7 @@ export function buildLiuyaoPlate(
 		palace,
 		shiYao,
 		yingYao,
+		calendar,
 		dayGanZhi,
 		monthBranch,
 		kongWang,

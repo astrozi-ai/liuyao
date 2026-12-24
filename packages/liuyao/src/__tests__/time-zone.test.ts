@@ -102,7 +102,7 @@ describe("Feature: 六爻按起卦人所在时区取时间", () => {
 		const routed = divine({ method: "time", datetime: INSTANT, timeZone: "Asia/Shanghai" });
 
 		expect(direct.metadata).toMatchObject({
-			seeds: { year: 2025, month: 1, day: 15, hour: 23, minute: 30 },
+			seeds: { yearBranch: 5, lunarMonth: 12, lunarDay: 16, hourBranch: 1 },
 		});
 		expect(routed.original.number).toBe(direct.original.number);
 	});
@@ -127,11 +127,10 @@ describe("Feature: 六爻按起卦人所在时区取时间", () => {
 			divineByTime({ datetime: LATE_ZI_IN_BEIJING_OFFSET, timeZone: "Asia/Shanghai" }).metadata
 				?.seeds,
 		).toEqual({
-			year: 2025,
-			month: 1,
-			day: 15,
-			hour: 23,
-			minute: 30,
+			yearBranch: 5,
+			lunarMonth: 12,
+			lunarDay: 16,
+			hourBranch: 1,
 		});
 	});
 });

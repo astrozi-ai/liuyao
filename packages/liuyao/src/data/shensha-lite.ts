@@ -138,17 +138,20 @@ const ZAISHA_MAP: Record<string, string> = {
 	丑: "卯",
 };
 
-const TIANDE_STEM_MAP: Record<string, string[]> = {
-	甲: ["丙"],
-	己: ["丙"],
-	乙: ["丁"],
-	庚: ["丁"],
-	丙: ["戊"],
-	辛: ["戊"],
-	丁: ["己"],
-	壬: ["己"],
-	戊: ["甲"],
-	癸: ["甲"],
+/** 天德按月建查：正丁二申三壬四辛五亥六甲七癸八寅九丙十乙十一巳十二庚，有干有支。 */
+const TIANDE_MONTH_MAP: Record<string, string> = {
+	寅: "丁",
+	卯: "申",
+	辰: "壬",
+	巳: "辛",
+	午: "亥",
+	未: "甲",
+	申: "癸",
+	酉: "寅",
+	戌: "丙",
+	亥: "乙",
+	子: "巳",
+	丑: "庚",
 };
 
 const YUEDE_BRANCH_TO_STEM: Record<string, string> = {
@@ -444,15 +447,20 @@ function buildAuspiciousRules(input: ShenshaInput): RuleSpec[] {
 			key: "tiande",
 			name: "天德",
 			category: "auspicious",
-			targets:
-				input.yearStem &&
-				input.monthStem &&
-				TIANDE_STEM_MAP[input.yearStem]?.includes(input.monthStem)
-					? ["月干"]
-					: [],
+			targets: one(input.monthBranch ? TIANDE_MONTH_MAP[input.monthBranch] : undefined).filter(
+				(target) =>
+					[
+						input.yearStem,
+						input.monthStem,
+						input.dayStem,
+						input.yearBranch,
+						input.monthBranch,
+						input.dayBranch,
+					].includes(target),
+			),
 			targetKind: "context",
 			description: "德星解厄，作辅助吉象，不单独改写卦义。",
-			sourceRule: "year_month_tiande",
+			sourceRule: "month_branch_tiande",
 		},
 		{
 			key: "yuede",

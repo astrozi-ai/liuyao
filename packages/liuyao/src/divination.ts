@@ -1,5 +1,6 @@
+import { BRANCHES, type BranchName } from "@iching/core";
+import { TRIGRAMS } from "@iching/core/yijing";
 import { deriveCalendarInfo } from "./calendar.ts";
-import { TRIGRAMS } from "./constants/trigrams.ts";
 import {
 	buildLinesFromTrigrams,
 	buildResultPayload,
@@ -8,7 +9,7 @@ import {
 	getTrigramByOrdinal,
 	normalizeModulo,
 } from "./hexagram-utils.ts";
-import { isoOffsetOf, querentWallClock } from "./time-zone.ts";
+import { isoOffsetOf } from "./time-zone.ts";
 import type {
 	DivinationRequest,
 	DivinationResult,
@@ -111,8 +112,15 @@ export const divineByNumbers = (params: {
 	return buildResultPayload("numbers", lines, question, { numbers, rest });
 };
 
+/** 地支数：子一至亥十二。 */
+const branchOrdinal = (branch: BranchName): number => BRANCHES.indexOf(branch) + 1;
+
 /**
- * 时间起卦。年月日时分都按起卦人时区取；起卦时刻与起卦人时区都由调用方给（客户端传设备时区，
+ * 时间起卦（《梅花易數》卷一「年月日時起例」）：年支数、农历月数、日数之和除 8 取上卦，再加时支数除 8 取下卦，
+ * 年月日时总数除 6 取动爻；不用公历数字，也不用分钟。年支取农历年的（正月初一换），闰月用所闰的月数，
+ * 23 点仍算当天的子时；这三样书里没写，见 `./provenance.ts` 的 `time-casting`。
+ *
+ * 年月日时都按起卦人时区取；起卦时刻与起卦人时区都由调用方给（客户端传设备时区，
  * 服务端传起卦人的时区），本包不读当前时间，也不读运行设备的时区。字符串时刻必须带 `Z` 或 UTC 偏移，
  * 否则 `new Date` 会按运行设备的时区读，同样的参数在不同机器上起出不同的卦。
  */
@@ -130,16 +138,19 @@ export const divineByTime = (params: {
 	}
 	const { timeZone } = params;
 	const calendar = deriveCalendarInfo(date, timeZone);
-	const { year, month, day, hour, minute } = querentWallClock(date, timeZone);
+	const { lunar } = calendar;
+	const yearBranch = normalizeModulo(lunar.year - 3, 12);
+	const hourBranch = branchOrdinal(calendar.sexagenary.hour.charAt(1) as BranchName);
 
-	const upper = getTrigramByOrdinal(normalizeModulo(year + month + day, 8));
-	const lower = getTrigramByOrdinal(normalizeModulo(year + month + day + hour, 8));
-	const movingLine = normalizeModulo(year + month + day + hour + minute, 6);
+	const dateSum = yearBranch + lunar.month + lunar.day;
+	const upper = getTrigramByOrdinal(normalizeModulo(dateSum, 8));
+	const lower = getTrigramByOrdinal(normalizeModulo(dateSum + hourBranch, 8));
+	const movingLine = normalizeModulo(dateSum + hourBranch, 6);
 	const lines = buildLinesFromTrigrams(lower.id, upper.id, movingLine);
 
 	return buildResultPayload("time", lines, params.question, {
 		datetime: date.toISOString(),
-		seeds: { year, month, day, hour, minute },
+		seeds: { yearBranch, lunarMonth: lunar.month, lunarDay: lunar.day, hourBranch },
 		calendar,
 	});
 };
