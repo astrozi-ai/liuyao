@@ -1,12 +1,14 @@
-import { describe, expect, it } from "vitest";
 import {
 	HEXAGRAM_BY_NAME,
 	HEXAGRAM_BY_NUMBER,
 	HEXAGRAM_BY_TRIGRAM,
 	HEXAGRAMS,
-} from "../constants/hexagrams.ts";
+	hexagramByName,
+	TRIGRAM_SEQUENCE,
+	TRIGRAMS,
+} from "@iching/core/yijing";
+import { describe, expect, it } from "vitest";
 import { JINGFANG_SEQUENCE } from "./fixtures/jingfang-sequence.ts";
-import { TRIGRAM_SEQUENCE, TRIGRAMS } from "../constants/trigrams.ts";
 import {
 	buildLinesFromTrigrams,
 	buildResultPayload,
@@ -86,12 +88,18 @@ describe("Feature: 64-hexagram lookup and trigram mapping invariants", () => {
 		expect(getHexagramByName("不存在")).toBeUndefined();
 	});
 
-	it("Given shared pinyin strings in catalog When looking up by pinyin Then first-match and map-overwrite reflect current collision", () => {
-		// TODO(liuyao-domain): #27(颐)/#42(益) share pinyin "yi", and #39(蹇)/#53(渐) share "jian".
+	it("Given shared pinyin strings in catalog When looking up by pinyin Then liuyao keeps first-match while @iching/core/yijing avoids overwrite and fails closed", () => {
+		// #27(颐)/#42(益) share pinyin "yi", and #39(蹇)/#53(渐) share "jian".
 		expect(getHexagramByName("yi")?.number).toBe(27);
-		expect(HEXAGRAM_BY_NAME.get("yi")?.number).toBe(42);
+		expect(HEXAGRAM_BY_NAME.get("yi")).toBeUndefined();
+		expect(() => hexagramByName("yi")).toThrow(
+			expect.objectContaining({ code: "YIJING_HEXAGRAM_AMBIGUOUS" }),
+		);
 		expect(getHexagramByName("jian")?.number).toBe(39);
-		expect(HEXAGRAM_BY_NAME.get("jian")?.number).toBe(53);
+		expect(HEXAGRAM_BY_NAME.get("jian")).toBeUndefined();
+		expect(() => hexagramByName("jian")).toThrow(
+			expect.objectContaining({ code: "YIJING_HEXAGRAM_AMBIGUOUS" }),
+		);
 	});
 
 	it("Given Jingfang sequence When comparing with HEXAGRAMS Then all 64 upper and lower trigrams match", () => {

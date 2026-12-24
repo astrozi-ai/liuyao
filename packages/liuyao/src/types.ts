@@ -1,36 +1,17 @@
-export type LineValue = "yin" | "yang";
+import type {
+	Hexagram,
+	HexagramDefinition,
+	LineValue,
+	Trigram,
+	TrigramId,
+} from "@iching/core/yijing";
+
+export type { Hexagram, HexagramDefinition, LineValue, Trigram, TrigramId };
 
 export type MovingLineValue = 6 | 7 | 8 | 9;
 
 export type Element = "wood" | "fire" | "earth" | "metal" | "water";
 export type YinYang = "yin" | "yang";
-
-export type TrigramId = "qian" | "dui" | "li" | "zhen" | "xun" | "kan" | "gen" | "kun";
-
-export interface Trigram {
-	id: TrigramId;
-	name: string;
-	pinyin: string;
-	element: Element;
-	attribute: string;
-	ordinal: number;
-	lines: LineValue[];
-}
-
-export interface HexagramDefinition {
-	number: number;
-	name: string;
-	pinyin: string;
-	alias?: string;
-	upper: TrigramId;
-	lower: TrigramId;
-	meaning: string;
-}
-
-export interface Hexagram extends HexagramDefinition {
-	lines: LineValue[];
-	code: string;
-}
 
 export interface LineState {
 	position: number;
@@ -149,60 +130,6 @@ export interface LiuyaoShenshaResult {
 
 // ========== 六爻专用类型 ==========
 
-/** 完整的卦象文本数据 */
-export interface HexagramText {
-	/** 卦序号 1-64 */
-	number: number;
-	/** 卦名（中文） */
-	name: string;
-	/** 卦符号 */
-	symbol: string;
-	/** 上卦 */
-	upperGua: string;
-	/** 下卦 */
-	lowerGua: string;
-	/** 卦全名，如"乾为天" */
-	title: string;
-	/** 卦结构说明，如"乾下乾上" */
-	subtitle: string;
-	/** 读音说明 */
-	pronunciation: string;
-	/** 简要描述 */
-	description: string;
-	/** 卦辞 */
-	guaCi: string;
-	/** 爻辞（6-7条，含用九/用六） */
-	yaoCi: string[];
-	/** 彖传 */
-	tuanZhuan: string[];
-	/** 象传 */
-	xiangZhuan: string[];
-	/** 文言传（乾坤两卦有完整文言） */
-	wenYan: string[];
-	/** 现代释义 */
-	meaning: string;
-	/** 来源URL */
-	sourceUrl?: string;
-}
-
-/** 六十四卦目录项（用于轻量列表浏览） */
-export interface HexagramCatalogItem {
-	/** 卦序号 1-64 */
-	number: number;
-	/** 卦名 */
-	name: string;
-	/** 卦符号 */
-	symbol: string;
-	/** 卦全名，如"乾为天" */
-	title: string;
-	/** 卦结构说明，如"乾下乾上" */
-	subtitle: string;
-	/** 上卦 */
-	upperGua: string;
-	/** 下卦 */
-	lowerGua: string;
-}
-
 /** 八宫归属 */
 export type PalaceId = "qian" | "dui" | "li" | "zhen" | "xun" | "kan" | "gen" | "kun";
 
@@ -295,6 +222,8 @@ export interface LiuyaoPlate {
 	shiYao: number;
 	/** 应爻位置 */
 	yingYao: number;
+	/** 四柱、农历、公历日与节气（由 `@iching/core/calendar` 按起卦人时区推导）。 */
+	calendar: CalendarInfo;
 	/** 日干支 */
 	dayGanZhi: string;
 	/** 月建 */

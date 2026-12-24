@@ -111,11 +111,7 @@ describe("buildLiuyaoPlate", () => {
 
 	it("Given fixed divination time When building plate Then shensha are attached with hit positions", () => {
 		const testDate = new Date(HOST_MORNING);
-		const divination = divineByTime({
-			datetime: testDate,
-			timeZone: HOST_ZONE,
-			question: "事业发展如何",
-		});
+		const divination = divineByHexagram({ hexagramId: 13, movingPositions: [5] });
 
 		const plate = buildLiuyaoPlate(divination, testDate, HOST_ZONE);
 		const names = [
@@ -144,6 +140,35 @@ describe("buildLiuyaoPlate", () => {
 		expect(keys).toEqual(
 			expect.arrayContaining(["tianxi", "tianyi_medical", "wangwang", "baihu_sha"]),
 		);
+	});
+
+	it("Given each month branch When its 天德 stands in the day pillar Then 天德 is listed with that stem or branch, and only then", () => {
+		const byMonth = Object.entries({
+			寅: "丁",
+			卯: "申",
+			辰: "壬",
+			巳: "辛",
+			午: "亥",
+			未: "甲",
+			申: "癸",
+			酉: "寅",
+			戌: "丙",
+			亥: "乙",
+			子: "巳",
+			丑: "庚",
+		});
+		const tiandeOf = (monthBranch: string, dayStem: string, dayBranch: string) =>
+			calculateLiuyaoShensha({ monthBranch, dayStem, dayBranch }).auspicious.find(
+				(item) => item.key === "tiande",
+			)?.targets;
+
+		for (const [month, target] of byMonth) {
+			const isStem = "甲乙丙丁戊己庚辛壬癸".includes(target);
+			expect(tiandeOf(month, isStem ? target : "戊", isStem ? "戌" : target), month).toEqual([
+				target,
+			]);
+			expect(tiandeOf(month, "戊", "戌"), month).toBeUndefined();
+		}
 	});
 });
 
